@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Video Advertisement Markers</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <h1>Available Videos</h1>
+  <ul>
+  {% for vid in video_ids %}
+    <li><a href="{{ url_for('video', video_id=vid) }}">{{ vid }}</a></li>
+  {% endfor %}
+  </ul>
+</body>
+</html>

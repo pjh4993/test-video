@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Advertisement Markers - {{ video_id }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <p><a href="{{ url_for('index') }}">&larr; Back to video list</a></p>
+  <h1>Video: {{ video_id }}</h1>
+  <div class="video-container">
+    <iframe id="player"
+            width="640" height="360"
+            src="https://www.youtube.com/embed/{{ video_id }}?enablejsapi=1"
+            frameborder="0" allowfullscreen>
+    </iframe>
+  </div>
+  <div id="timeline" class="timeline"></div>
+  <div id="info-panel" class="info-panel" style="margin-top:10px; padding:10px; border:1px solid #ccc;"></div>
+
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script>
+    // Helper to parse HH:MM:SS into seconds
+    function parseTime(t) {
+      var p = t.split(':').map(Number);
+      return p[0] * 3600 + p[1] * 60 + p[2];
+    }
+    function secondsToTime(sec) {
+      var h = Math.floor(sec/3600),
+          m = Math.floor((sec % 3600) / 60),
+          s = Math.floor(sec % 60);
+      return [h, m, s].map(function(n) { return n < 10 ? '0'+n : n; }).join(':');
+    }
+
+    var scenes = {{ scenes|tojson }};
+    var videoLength = {{ video_length }};
+
+    // YouTube Player API setup
+    var player;
+    function onYouTubeIframeAPIReady() {
+      player = new YT.Player('player');
+    }
+
+    // Display scene information in the info panel
+    function showInfo(scene) {
+      var panel = document.getElementById('info-panel');
+      // Display all scene fields in a table
+      var html = '<h3>' + scene.scene_id + '</h3>'
+        + '<table>';
+      Object.keys(scene).forEach(function(key) {
+        var val = scene[key];
+        if (key === 'scene_id') return; // already in header
+        // pretty-print objects/arrays
+        if (typeof val === 'object') {
+          val = '<pre>' + JSON.stringify(val, null, 2) + '</pre>';
+        }
+        html += '<tr><td><strong>' + key + '</strong></td><td>' + val + '</td></tr>';
+      });
+      html += '</table>';
+      panel.innerHTML = html;
+    }
+    var timeline = document.getElementById('timeline');
+    // Set dimensions
+    var width = 640, height = 50;
+    timeline.style.position = 'relative';
+    timeline.style.width = width + 'px';
+    timeline.style.height = height + 'px';
+    timeline.style.background = '#eeeeee';
+
+    scenes.forEach(function(scene) {
+      var start = parseTime(scene.start_time);
+      var end = parseTime(scene.end_time);
+      var left = (start / videoLength) * width;
+      var w = ((end - start) / videoLength) * width;
+      // Scene segment
+      var seg = document.createElement('div');
+      seg.style.position = 'absolute';
+      seg.style.left = left + 'px';
+      seg.style.width = w + 'px';
+      seg.style.top = '0px';
+      seg.style.height = height + 'px';
+      seg.style.background = 'rgba(0,150,0,0.3)';
+      seg.title = scene.scene_id + ': ' + scene.start_time + ' - ' + scene.end_time;
+      timeline.appendChild(seg);
+      seg.addEventListener('click', function() {
+        if (player && player.seekTo) {
+          player.seekTo(start, true);
+        }
+        showInfo(scene);
+      });
+      // Ad marker at midpoint
+      var markerTime = start + (end - start) / 2;
+      var mk = document.createElement('div');
+      mk.style.position = 'absolute';
+      mk.style.left = ((markerTime / videoLength) * width) + 'px';
+      mk.style.top = '0px';
+      mk.style.width = '2px';
+      mk.style.height = height + 'px';
+      mk.style.background = 'red';
+      mk.title = 'Ad Marker at ' + secondsToTime(markerTime) + ' (score: ' + scene.confidence_score + ')';
+      timeline.appendChild(mk);
+    });
+  </script>
+</body>
+</html>

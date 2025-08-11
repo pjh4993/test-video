@@ -1,0 +1,496 @@
+[
+    {
+        "scene_id": "scene_0000",
+        "start_time": "00:00:00",
+        "end_time": "00:00:19",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "suspense",
+                "excitement",
+                "joy"
+            ],
+            "themes": [
+                "game",
+                "challenge",
+                "comedy"
+            ],
+            "actions": [
+                "sitting",
+                "praying",
+                "throwing",
+                "cheering"
+            ],
+            "objects": [
+                "ping pong ball",
+                "bag",
+                "couch"
+            ],
+            "characters": [
+                "group of men",
+                "woman"
+            ],
+            "weather": [],
+            "brands": [
+                "SBS"
+            ]
+        },
+        "locations": [
+            "waiting room"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "game",
+            "challenge",
+            "ping pong ball toss",
+            "bingo"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "In a waiting room, a group of people watch intently as a man attempts to throw a ping pong ball into a bag on the floor. A woman prays for success. The ball goes in, and the group celebrates excitedly. The scene transitions to the show's title card."
+    },
+    {
+        "scene_id": "scene_0001",
+        "start_time": "00:00:19",
+        "end_time": "00:00:31",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [],
+            "themes": [
+                "game rules"
+            ],
+            "actions": [],
+            "objects": [
+                "camera bag",
+                "ping pong ball",
+                "cups"
+            ],
+            "characters": [],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "game explanation",
+            "bingo",
+            "challenge",
+            "rules"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.98,
+        "description": "A title sequence with graphics explains the game's objective: to create a line of bingo by bouncing ping pong balls into cups inside a camera bag. The first stage requires making one line with five balls."
+    },
+    {
+        "scene_id": "scene_0002",
+        "start_time": "00:00:31",
+        "end_time": "00:01:47",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "concentration",
+                "hopefulness",
+                "disappointment",
+                "frustration"
+            ],
+            "themes": [
+                "challenge",
+                "game",
+                "failure"
+            ],
+            "actions": [
+                "sitting",
+                "throwing",
+                "bouncing",
+                "clapping",
+                "sighing"
+            ],
+            "objects": [
+                "ping pong ball",
+                "camera bag",
+                "cups"
+            ],
+            "characters": [
+                "group of men",
+                "two doctors"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "waiting room"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "ping pong ball toss",
+            "bingo game",
+            "challenge",
+            "missed shot",
+            "first attempt"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.94,
+        "description": "The first round of the bingo challenge starts. The men take turns trying to bounce ping pong balls into the cups. They successfully land one ball, but subsequent attempts miss, leading to groans of disappointment and frustration. They discuss the difficulty of the game."
+    },
+    {
+        "scene_id": "scene_0003",
+        "start_time": "00:01:47",
+        "end_time": "00:03:25",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "hopefulness",
+                "suspense",
+                "excitement",
+                "joy",
+                "celebration"
+            ],
+            "themes": [
+                "challenge",
+                "teamwork",
+                "success",
+                "comedy"
+            ],
+            "actions": [
+                "throwing",
+                "bouncing",
+                "cheering",
+                "celebrating",
+                "high-fiving"
+            ],
+            "objects": [
+                "ping pong ball",
+                "camera bag",
+                "cups",
+                "coffee machine box"
+            ],
+            "characters": [
+                "group of men",
+                "two doctors"
+            ],
+            "weather": [],
+            "brands": [
+                "Platinum"
+            ]
+        },
+        "locations": [
+            "waiting room"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "ping pong ball toss",
+            "bingo game",
+            "success",
+            "celebration",
+            "clutch shot"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "The second attempt at the bingo challenge. After two successful throws, the final player makes a clutch shot, completing the bingo line. The entire group erupts in wild celebration, high-fiving and shouting with joy. They have won the first prize, a coffee machine."
+    },
+    {
+        "scene_id": "scene_0004",
+        "start_time": "00:03:25",
+        "end_time": "00:04:12",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "joy",
+                "excitement",
+                "anticipation"
+            ],
+            "themes": [
+                "reward",
+                "decision making",
+                "challenge"
+            ],
+            "actions": [
+                "celebrating",
+                "receiving prize",
+                "discussing",
+                "deciding"
+            ],
+            "objects": [
+                "coffee machine",
+                "electric bicycle box"
+            ],
+            "characters": [
+                "group of men",
+                "two doctors",
+                "staff member"
+            ],
+            "weather": [],
+            "brands": [
+                "Platinum",
+                "MOTO"
+            ]
+        },
+        "locations": [
+            "waiting room",
+            "hallway"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "prize",
+            "coffee machine",
+            "electric bicycle",
+            "go or stop",
+            "next level"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "After winning the coffee machine, the group celebrates. They are presented with the option to stop or continue to the next level for an electric bicycle. The doctors, excited, decide to continue the challenge. A large box for the electric bicycle is brought in."
+    },
+    {
+        "scene_id": "scene_0005",
+        "start_time": "00:04:12",
+        "end_time": "00:06:53",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "suspense",
+                "excitement",
+                "joy",
+                "anticipation"
+            ],
+            "themes": [
+                "challenge",
+                "teamwork",
+                "success",
+                "comedy"
+            ],
+            "actions": [
+                "sitting",
+                "talking",
+                "throwing",
+                "celebrating",
+                "cheering",
+                "clapping"
+            ],
+            "objects": [
+                "ping pong balls",
+                "backpack",
+                "couch",
+                "water bottles",
+                "bowls"
+            ],
+            "characters": [
+                "group of men",
+                "man and woman in lab coats"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "indoor studio",
+            "waiting room"
+        ],
+        "genre": "reality show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "game",
+            "challenge",
+            "ping pong ball toss",
+            "bingo",
+            "teamwork",
+            "success",
+            "celebration"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.98,
+        "description": "A group of men are playing a game where they throw ping pong balls into a backpack with nine compartments to get bingo. After several tense attempts, they successfully land balls in key spots, leading to loud celebrations and cheering. Two people in lab coats watch and react with excitement. They successfully complete the challenge by getting three rows of bingo, erupting in a joyous celebration."
+    },
+    {
+        "scene_id": "scene_0006",
+        "start_time": "00:06:53",
+        "end_time": "00:08:04",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "joy",
+                "relief",
+                "excitement",
+                "anticipation"
+            ],
+            "themes": [
+                "decision making",
+                "reward",
+                "strategy"
+            ],
+            "actions": [
+                "celebrating",
+                "talking",
+                "hugging",
+                "laughing",
+                "reading",
+                "deciding"
+            ],
+            "objects": [
+                "couch",
+                "paper",
+                "blood pressure monitor"
+            ],
+            "characters": [
+                "group of men",
+                "man and woman in lab coats"
+            ],
+            "weather": [],
+            "brands": [
+                "InBody"
+            ]
+        },
+        "locations": [
+            "indoor studio",
+            "waiting room"
+        ],
+        "genre": "reality show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "celebration",
+            "prize reveal",
+            "decision",
+            "Go or Stop",
+            "blood pressure monitor",
+            "InBody"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.97,
+        "description": "Following their successful completion of the game, the group celebrates enthusiastically. The hosts, a man and a woman in lab coats, reveal the prize for the next, more difficult stage: a high-end InBody blood pressure monitor. After a brief discussion and with a lot of remaining attempts, the team unanimously decides to 'Go' for the next challenge."
+    },
+    {
+        "scene_id": "scene_0007",
+        "start_time": "00:08:04",
+        "end_time": "00:13:46",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "suspense",
+                "excitement",
+                "joy",
+                "frustration",
+                "anticipation"
+            ],
+            "themes": [
+                "challenge",
+                "teamwork",
+                "comedy",
+                "competition"
+            ],
+            "actions": [
+                "sitting",
+                "talking",
+                "throwing",
+                "cheering",
+                "celebrating"
+            ],
+            "objects": [
+                "ping pong ball",
+                "backpack",
+                "couch",
+                "water bottle"
+            ],
+            "characters": [
+                "group of men",
+                "man in doctor's coat",
+                "woman in doctor's coat"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "lounge",
+            "clinic waiting room"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "game",
+            "challenge",
+            "ping pong ball",
+            "bingo",
+            "success",
+            "failure",
+            "celebration",
+            "variety show"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "A group of people, including two dressed as doctors, are engrossed in a game. They are attempting to throw ping pong balls into compartments within a backpack to complete a bingo-like challenge. The scene is filled with suspense and fluctuating emotions as they succeed and fail. The tension builds to a peak, culminating in a final, successful throw that causes everyone to erupt in joyous celebration."
+    },
+    {
+        "scene_id": "scene_0008",
+        "start_time": "00:13:46",
+        "end_time": "00:14:47",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "joy",
+                "excitement",
+                "triumph"
+            ],
+            "themes": [
+                "success",
+                "celebration",
+                "teamwork"
+            ],
+            "actions": [
+                "cheering",
+                "jumping",
+                "hugging",
+                "clapping",
+                "laughing"
+            ],
+            "objects": [
+                "ping pong ball",
+                "bowl",
+                "couch",
+                "camera bag"
+            ],
+            "characters": [
+                "group of men",
+                "doctors"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "waiting room"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "challenge success",
+            "celebration",
+            "team game",
+            "joyful moment",
+            "cheering"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.98,
+        "description": "A group of people erupts in ecstatic celebration after successfully completing a challenge. They jump up from the couch, cheer loudly, hug each other, and laugh with joy and relief. The scene includes a replay of the triumphant moment, showing a ping pong ball landing in a bowl. Two of the people celebrating are wearing white coats, suggesting they are medical professionals."
+    }
+]

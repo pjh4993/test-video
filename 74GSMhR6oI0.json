@@ -1,0 +1,1548 @@
+[
+    {
+        "scene_id": "scene_0000",
+        "start_time": "00:00:00",
+        "end_time": "00:00:42",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "excitement",
+                "determination"
+            ],
+            "themes": [
+                "sports",
+                "training",
+                "teamwork"
+            ],
+            "actions": [
+                "coaching",
+                "training",
+                "playing soccer",
+                "shooting",
+                "dribbling",
+                "celebrating"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal post",
+                "sports attire",
+                "banners"
+            ],
+            "characters": [
+                "female soccer players",
+                "coach",
+                "goalkeeper"
+            ],
+            "weather": [],
+            "brands": [
+                "SBS",
+                "Adidas"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "soccer",
+            "women's soccer",
+            "training",
+            "sports",
+            "team",
+            "FC Actionista",
+            "FC Balladream"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "start",
+        "confidence_score": 0.95,
+        "description": "The video opens with an SBS logo and an Adidas advertisement featuring people playing soccer. It then transitions to an indoor soccer stadium, showing the logos for two teams, \"FC 액셔니스타\" and \"FC 발라드림\". A man, presumably a coach, is instructing a female goalkeeper. The scene then cuts to a montage of female soccer players training, showing them dribbling, shooting, and celebrating a goal."
+    },
+    {
+        "scene_id": "scene_0001",
+        "start_time": "00:00:42",
+        "end_time": "00:01:17",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "anticipation",
+                "determination",
+                "focus"
+            ],
+            "themes": [
+                "competition",
+                "sportsmanship",
+                "pre-game"
+            ],
+            "actions": [
+                "walking",
+                "lining up",
+                "listening",
+                "praying"
+            ],
+            "objects": [
+                "soccer ball",
+                "referee whistle",
+                "team uniforms",
+                "banners",
+                "scoreboard"
+            ],
+            "characters": [
+                "FC Actionista players",
+                "FC Balladream players",
+                "referees",
+                "children",
+                "announcers"
+            ],
+            "weather": [],
+            "brands": [
+                "SBS",
+                "Adidas",
+                "Incredibwear"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "soccer match",
+            "team introduction",
+            "kickoff",
+            "women's soccer",
+            "competition"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.98,
+        "description": "Two female soccer teams, \"FC 액셔니스타\" in orange and \"FC 발라드림\" in mint green, enter the field led by referees and accompanied by children. They line up, and the announcers introduce the teams. A graphic overlay shows the starting lineup for both teams. The players look focused and determined before the match begins. The referee blows the whistle to start the game."
+    },
+    {
+        "scene_id": "scene_0002",
+        "start_time": "00:01:17",
+        "end_time": "00:03:37",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "intensity",
+                "excitement",
+                "tension"
+            ],
+            "themes": [
+                "sports competition",
+                "offense vs defense",
+                "teamwork"
+            ],
+            "actions": [
+                "playing soccer",
+                "kicking",
+                "passing",
+                "shooting",
+                "defending",
+                "saving goal",
+                "tackling"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal post",
+                "team uniforms",
+                "scoreboard"
+            ],
+            "characters": [
+                "FC Actionista players",
+                "FC Balladream players",
+                "Risa (goalkeeper)",
+                "coaches",
+                "referee"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS",
+                "Incredibwear"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "soccer game",
+            "fast-paced action",
+            "goal attempts",
+            "goalkeeper saves",
+            "intense match",
+            "women's futsal"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.97,
+        "description": "The game begins with a kickoff. The players from both teams immediately engage in intense play. The ball moves quickly across the field. There are several offensive pushes from the orange team, \"FC 액셔니스타,\" with multiple players taking shots on goal. The mint green team's goalkeeper, Risa, makes a series of impressive saves, preventing any goals. The players show great athleticism, tackling, passing, and shooting. The coaches shout instructions from the sidelines."
+    },
+    {
+        "scene_id": "scene_0003",
+        "start_time": "00:03:37",
+        "end_time": "00:06:07",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "intense",
+                "focused",
+                "anxious",
+                "competitive"
+            ],
+            "themes": [
+                "competition",
+                "teamwork",
+                "sports"
+            ],
+            "actions": [
+                "playing soccer",
+                "running",
+                "kicking",
+                "defending",
+                "coaching",
+                "shooting"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "jersey",
+                "scoreboard"
+            ],
+            "characters": [
+                "female soccer players",
+                "coach",
+                "referee",
+                "spectators"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium",
+            "futsal court"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "women's soccer",
+            "futsal",
+            "sports competition",
+            "FC Actionista",
+            "FC Balladream",
+            "goal attempt",
+            "defense",
+            "video review"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.98,
+        "description": "An intense indoor soccer match between FC Actionista (orange jerseys) and FC Balladream (green jerseys) with the score tied at 0-0. The scene shows continuous back-and-forth gameplay, with players dribbling, passing, and attempting shots. The play culminates in a controversial moment where a shot by FC Actionista is blocked, prompting their coach to call for an On-Field Review for a potential handball, creating a pause in the game."
+    },
+    {
+        "scene_id": "scene_0004",
+        "start_time": "00:06:07",
+        "end_time": "00:08:37",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tension",
+                "anticipation",
+                "joy",
+                "celebration"
+            ],
+            "themes": [
+                "competition",
+                "strategy",
+                "decisive moment"
+            ],
+            "actions": [
+                "playing soccer",
+                "disputing a call",
+                "coaching",
+                "huddling",
+                "kicking",
+                "scoring a goal",
+                "celebrating"
+            ],
+            "objects": [
+                "soccer ball",
+                "goalpost",
+                "referee card",
+                "scoreboard",
+                "microphone"
+            ],
+            "characters": [
+                "soccer players",
+                "coach",
+                "referee",
+                "commentators"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "soccer",
+            "penalty kick",
+            "VAR",
+            "goal",
+            "women's soccer",
+            "team celebration",
+            "sports competition"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.98,
+        "description": "A coach requests an on-field review for a potential handball, which the referee confirms, leading to a penalty kick. After strategic huddles, a player from the orange team scores, making the score 1-0. The team and coach celebrate the crucial first goal."
+    },
+    {
+        "scene_id": "scene_0005",
+        "start_time": "00:08:37",
+        "end_time": "00:10:32",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "determination",
+                "surprise",
+                "joy",
+                "shock",
+                "frustration"
+            ],
+            "themes": [
+                "comeback",
+                "competition",
+                "resilience"
+            ],
+            "actions": [
+                "playing soccer",
+                "dribbling",
+                "shooting",
+                "scoring a goal",
+                "celebrating"
+            ],
+            "objects": [
+                "soccer ball",
+                "goalpost",
+                "scoreboard",
+                "trophies"
+            ],
+            "characters": [
+                "soccer players",
+                "coach",
+                "goalkeeper"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS",
+                "INCREDIWEAR"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "soccer",
+            "equalizer",
+            "long-shot goal",
+            "team celebration",
+            "comeback",
+            "women's soccer"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.97,
+        "description": "After conceding a goal, the green team plays aggressively. Player Seogi scores a surprising long-distance goal, tying the game 1-1. The team celebrates the quick equalizer, while the opposing goalkeeper reacts with shock and frustration."
+    },
+    {
+        "scene_id": "scene_0006",
+        "start_time": "00:10:32",
+        "end_time": "00:12:21",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tense",
+                "competitive",
+                "focused"
+            ],
+            "themes": [
+                "sports",
+                "competition",
+                "teamwork"
+            ],
+            "actions": [
+                "playing soccer",
+                "running",
+                "passing",
+                "defending",
+                "coaching"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "jersey",
+                "scoreboard",
+                "whistle"
+            ],
+            "characters": [
+                "female soccer players",
+                "coaches",
+                "referee",
+                "spectators"
+            ],
+            "weather": [],
+            "brands": [
+                "SBS",
+                "Adidas",
+                "Incredibwear"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "futsal",
+            "women's soccer",
+            "sports competition",
+            "Kick a Goal",
+            "FC Actionista",
+            "FC Balladream",
+            "intense match"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "The futsal match between FC Actionista and FC Balladream is underway with a 1-1 tie. The scene shows fast-paced gameplay with players from both teams running, passing, and defending. Coaches shout instructions from the sidelines, and the crowd watches intently. A handball foul is called, adding to the tension."
+    },
+    {
+        "scene_id": "scene_0007",
+        "start_time": "00:12:21",
+        "end_time": "00:14:34",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tense",
+                "dramatic",
+                "anxious",
+                "joy",
+                "relief",
+                "disappointment"
+            ],
+            "themes": [
+                "sports",
+                "climax",
+                "redemption",
+                "pressure"
+            ],
+            "actions": [
+                "penalty kick",
+                "saving a goal",
+                "celebrating",
+                "hugging",
+                "coaching",
+                "calling a timeout"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "whistle",
+                "jersey",
+                "trophies"
+            ],
+            "characters": [
+                "Seo-gi",
+                "Lee Chae-young",
+                "Taemi",
+                "coaches",
+                "teammates",
+                "referee"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS",
+                "G League",
+                "Incredibwear"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "penalty kick",
+            "goalkeeper save",
+            "dramatic moment",
+            "futsal",
+            "women's soccer",
+            "Kick a Goal",
+            "clutch play",
+            "timeout"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.98,
+        "description": "A dramatic penalty kick is awarded to FC Balladream after a handball foul. The tension builds as Seo-gi prepares to take the shot against goalkeeper Lee Chae-young. Lee Chae-young makes a spectacular save, leading to a jubilant celebration by her FC Actionista teammates and disappointment for FC Balladream. The coach for FC Actionista immediately calls a timeout. The scene is followed by an Adidas ad break."
+    },
+    {
+        "scene_id": "scene_0008",
+        "start_time": "00:16:55",
+        "end_time": "00:17:24",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tension",
+                "excitement",
+                "joy",
+                "disappointment"
+            ],
+            "themes": [
+                "sports",
+                "competition",
+                "teamwork",
+                "near miss"
+            ],
+            "actions": [
+                "kicking",
+                "shooting",
+                "running",
+                "cheering",
+                "celebrating",
+                "coaching"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "net",
+                "jersey",
+                "shorts"
+            ],
+            "characters": [
+                "female soccer players",
+                "coach"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "Incredibwear",
+                "SBS"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "futsal",
+            "women's soccer",
+            "goal attempt",
+            "missed shot",
+            "sports reality show",
+            "FC Balladream",
+            "FC Actionista"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "During a fast-paced women's futsal match, the FC Balladream goalkeeper makes a long throw. An attacking player, Seogi, receives the bounced ball and takes a quick turning shot on goal. The shot hits the side netting, narrowly missing a goal. Her teammates and coach react with excitement and cheers for the impressive attempt."
+    },
+    {
+        "scene_id": "scene_0009",
+        "start_time": "00:17:34",
+        "end_time": "00:20:30",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "excitement",
+                "suspense",
+                "tension",
+                "determination"
+            ],
+            "themes": [
+                "competition",
+                "sportsmanship",
+                "teamwork"
+            ],
+            "actions": [
+                "running",
+                "kicking",
+                "passing",
+                "dribbling",
+                "defending",
+                "shooting",
+                "saving"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "jersey",
+                "cleats"
+            ],
+            "characters": [
+                "female soccer players",
+                "referee",
+                "coaches",
+                "spectators",
+                "commentators"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "Incrediwear",
+                "SBS",
+                "G.League",
+                "F50"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "women's soccer",
+            "futsal",
+            "FC Actionista",
+            "FC Balladream",
+            "G.League",
+            "soccer match",
+            "competition"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "An intense indoor soccer match between two female teams, FC Actionista (orange jerseys) and FC Balladream (light green jerseys), with the score tied 1-1. The scene features fast-paced, back-and-forth action with numerous passes, dribbles, and tackles. Both teams create scoring opportunities, including a sharp through-pass by an FC Actionista player and a header attempt by FC Balladream, but the goalkeepers make crucial saves. Coaches are shown on the sidelines giving instructions, and commentators analyze the tight and highly skilled gameplay."
+    },
+    {
+        "scene_id": "scene_0010",
+        "start_time": "00:20:30",
+        "end_time": "00:23:55",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tension",
+                "excitement",
+                "joy",
+                "sportsmanship"
+            ],
+            "themes": [
+                "competition",
+                "teamwork",
+                "perseverance"
+            ],
+            "actions": [
+                "playing soccer",
+                "dribbling",
+                "shooting",
+                "scoring",
+                "celebrating",
+                "tackling",
+                "defending"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "jersey",
+                "whistle"
+            ],
+            "characters": [
+                "female soccer players",
+                "coach",
+                "referee",
+                "FC Actionista",
+                "FC Balladream",
+                "Jeong Hae-in",
+                "Park Ji-an",
+                "Seo-gi",
+                "Min-seo",
+                "Tae-mi"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS",
+                "G.LEAGUE",
+                "INCREDIWEAR"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "women's soccer",
+            "indoor soccer",
+            "goal",
+            "counter-attack",
+            "G.LEAGUE",
+            "FC Actionista",
+            "FC Balladream",
+            "Jeong Hae-in"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.98,
+        "description": "In a tense women's indoor soccer match between FC Actionista and FC Balladream, the score is tied 1-1. The scene features multiple attacks, a blocked shot, a corner kick, and a foul followed by a moment of sportsmanship. In a climactic counter-attack, Park Ji-an of FC Actionista dribbles past defenders and makes a crucial pass to Jeong Hae-in, who scores a goal. The team and their coach celebrate enthusiastically as they take a 2-1 lead just before halftime."
+    },
+    {
+        "scene_id": "scene_0011",
+        "start_time": "00:23:55",
+        "end_time": "00:28:22",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tense",
+                "determined",
+                "excitement",
+                "joy"
+            ],
+            "themes": [
+                "competition",
+                "teamwork",
+                "perseverance"
+            ],
+            "actions": [
+                "playing soccer",
+                "running",
+                "kicking",
+                "defending",
+                "huddling",
+                "celebrating"
+            ],
+            "objects": [
+                "soccer ball",
+                "goalpost",
+                "scoreboard",
+                "uniforms"
+            ],
+            "characters": [
+                "female soccer players",
+                "coaches",
+                "referee",
+                "commentators",
+                "spectators"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS",
+                "INCREDIWEAR"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "Sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "women's soccer",
+            "indoor soccer",
+            "FC Balladream",
+            "FC Actionista",
+            "goal",
+            "competition",
+            "team huddle",
+            "celebration"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "The second half of a tense indoor women's soccer match between FC Balladream (light green uniforms) and FC Actionista (orange uniforms). The score is 1-2. Both teams huddle with their coaches for a pep talk. The game resumes with intense back-and-forth play, including several close shots and saves by both goalkeepers. Near the end of the clip, a player from FC Balladream scores a dramatic long-distance goal, tying the game 2-2. The team celebrates enthusiastically."
+    },
+    {
+        "scene_id": "scene_0012",
+        "start_time": "00:28:17",
+        "end_time": "00:32:36",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tension",
+                "excitement",
+                "determination",
+                "frustration",
+                "focus"
+            ],
+            "themes": [
+                "competition",
+                "sports",
+                "teamwork",
+                "perseverance"
+            ],
+            "actions": [
+                "running",
+                "kicking",
+                "dribbling",
+                "tackling",
+                "saving",
+                "shooting",
+                "coaching"
+            ],
+            "objects": [
+                "soccer ball",
+                "goalpost",
+                "scoreboard",
+                "jersey",
+                "camera",
+                "whistle"
+            ],
+            "characters": [
+                "female athletes",
+                "coaches",
+                "referee",
+                "spectators",
+                "Kyeong-seo",
+                "Jeong Hye-in"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS",
+                "Incredibwear",
+                "F50"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium",
+            "futsal court"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "soccer",
+            "futsal",
+            "women's soccer",
+            "tied game",
+            "competition",
+            "team sports",
+            "goalkeeper save"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A women's indoor soccer match is tied 2-2. The scene begins with a replay of a goal, then cuts to the emotional reactions of the players. The game restarts with intense, fast-paced action. Both teams create multiple scoring opportunities, leading to crucial saves and displays of frustration and determination. The coaches are actively giving instructions from the sidelines."
+    },
+    {
+        "scene_id": "scene_0013",
+        "start_time": "00:32:32",
+        "end_time": "00:35:50",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "excitement",
+                "tension",
+                "frustration",
+                "concern"
+            ],
+            "themes": [
+                "sports competition"
+            ],
+            "actions": [
+                "playing soccer",
+                "running",
+                "kicking",
+                "shooting",
+                "defending",
+                "falling",
+                "blocking"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "jersey",
+                "whistle"
+            ],
+            "characters": [
+                "female soccer players",
+                "referee",
+                "coaches"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS",
+                "INCREDIWEAR"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "women's soccer",
+            "indoor soccer",
+            "futsal",
+            "competition",
+            "FC Actionista",
+            "FC Balladream"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "A tense indoor soccer match between two women's teams, FC Balladream (in green) and FC Actionista (in orange). The play is fast-paced with multiple counter-attacks and shots on goal. One player misses a clear chance, hitting the side of the net. Later, two players collide and fall, causing a temporary stop in play. The scene ends with another missed scoring opportunity after a great defensive play."
+    },
+    {
+        "scene_id": "scene_0014",
+        "start_time": "00:35:50",
+        "end_time": "00:39:25",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "suspense",
+                "excitement",
+                "joy",
+                "disappointment"
+            ],
+            "themes": [
+                "competition",
+                "teamwork",
+                "sportsmanship"
+            ],
+            "actions": [
+                "playing soccer",
+                "passing",
+                "shooting",
+                "saving goal",
+                "scoring goal",
+                "celebrating"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "jersey",
+                "trophies"
+            ],
+            "characters": [
+                "female soccer players",
+                "coach",
+                "referee",
+                "spectators"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "indoor soccer",
+            "women's soccer",
+            "goal",
+            "celebration",
+            "FC 액셔니스타",
+            "FC 발라드림"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "In an intense indoor soccer match, the orange team, FC 액셔니스타, relentlessly attacks. After several failed attempts, including a saved shot and a missed opportunity from a corner kick, they capitalize on a defensive error from FC 발라드림. Player Jeong Hae-in scores, putting her team ahead 3-2. The team celebrates the crucial goal with immense joy."
+    },
+    {
+        "scene_id": "scene_0015",
+        "start_time": "00:39:25",
+        "end_time": "00:39:53",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "disappointment",
+                "determination",
+                "focus"
+            ],
+            "themes": [
+                "competition",
+                "resilience",
+                "strategy"
+            ],
+            "actions": [
+                "regrouping",
+                "coaching",
+                "talking",
+                "preparing for kick-off"
+            ],
+            "objects": [
+                "soccer ball",
+                "jersey",
+                "goal"
+            ],
+            "characters": [
+                "female soccer players",
+                "coach",
+                "referee"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "soccer",
+            "regrouping",
+            "coaching",
+            "kick-off",
+            "determination"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.9,
+        "description": "After conceding a goal, the FC 발라드림 players look dejected. Their coach encourages them to refocus. On the other side, the FC 액셔니스타 players are confident and ready to continue their attack as they prepare for the restart."
+    },
+    {
+        "scene_id": "scene_0016",
+        "start_time": "00:39:53",
+        "end_time": "00:40:34",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tension",
+                "shock",
+                "disappointment",
+                "frustration",
+                "relief"
+            ],
+            "themes": [
+                "competition",
+                "missed opportunity",
+                "pressure"
+            ],
+            "actions": [
+                "playing soccer",
+                "passing",
+                "intercepting",
+                "shooting",
+                "missing goal"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "jersey"
+            ],
+            "characters": [
+                "female soccer players",
+                "coach",
+                "Tae-mi"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "soccer",
+            "missed goal",
+            "counter attack",
+            "one-on-one",
+            "frustration",
+            "close call"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "The game restarts, but a misplaced pass by FC 발라드림 leads to a golden opportunity for FC 액셔니스타. Player Tae-mi breaks away for a clear one-on-one with the goalkeeper but shockingly misses the target. Tae-mi and her teammates are left in disbelief and frustration after squandering a chance to seal the game."
+    },
+    {
+        "scene_id": "scene_0017",
+        "start_time": "00:40:34",
+        "end_time": "00:41:31",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "intense",
+                "focused",
+                "frustrated",
+                "anxious"
+            ],
+            "themes": [
+                "sports",
+                "competition",
+                "teamwork"
+            ],
+            "actions": [
+                "playing soccer",
+                "shouting",
+                "coaching",
+                "dribbling",
+                "shooting",
+                "saving"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "jersey",
+                "sports shoes"
+            ],
+            "characters": [
+                "female soccer players",
+                "male coaches",
+                "referee",
+                "spectators"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "women's soccer",
+            "indoor soccer",
+            "goal attempt",
+            "goalkeeper save",
+            "missed shot",
+            "frustration"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "In a tense indoor soccer match, a player from the team in light green jerseys takes a shot on goal. The goalkeeper in the orange jersey makes a crucial save, causing visible frustration and disappointment among the attacking team's players and their coach, who gestures emphatically from the sidelines."
+    },
+    {
+        "scene_id": "scene_0018",
+        "start_time": "00:41:31",
+        "end_time": "00:42:50",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tense",
+                "hopeful",
+                "frustrated",
+                "disappointed"
+            ],
+            "themes": [
+                "sports",
+                "competition",
+                "near miss"
+            ],
+            "actions": [
+                "playing soccer",
+                "set piece",
+                "kick-in",
+                "heading",
+                "shouting",
+                "coaching"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "jersey",
+                "whistle"
+            ],
+            "characters": [
+                "female soccer players",
+                "male coaches",
+                "referee"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "women's soccer",
+            "set piece",
+            "header",
+            "missed goal",
+            "close call",
+            "frustration"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "The team in light green jerseys sets up for a kick-in near the opponent's goal. The ball is kicked into the penalty area, and a player gets a header on it, but it narrowly misses the goal. The players, especially the one who took the header, react with extreme frustration and disappointment, screaming and holding their heads in disbelief."
+    },
+    {
+        "scene_id": "scene_0019",
+        "start_time": "00:42:50",
+        "end_time": "00:45:30",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "frustration",
+                "determination",
+                "relief",
+                "intensity",
+                "excitement"
+            ],
+            "themes": [
+                "competition",
+                "sportsmanship",
+                "perseverance"
+            ],
+            "actions": [
+                "playing soccer",
+                "running",
+                "kicking",
+                "defending",
+                "shouting",
+                "coaching",
+                "scoring goal"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "jersey",
+                "scoreboard",
+                "whistle"
+            ],
+            "characters": [
+                "female soccer players",
+                "coaches",
+                "referee",
+                "spectators"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium",
+            "arena"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "women's soccer",
+            "indoor soccer",
+            "goal attempt",
+            "sports competition",
+            "team sports",
+            "goal"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.98,
+        "description": "A women's indoor soccer match is in progress. The team in orange jerseys (FC 액셔니스타) is attacking. Players from both teams, orange and light green (FC 발라드림), are shown with various expressions of frustration, determination, and relief after a series of missed shots and defensive plays. The coaches are seen shouting instructions from the sidelines. The score is 2-3. An intense moment unfolds as the orange team makes several attempts on goal, but the light green team's defense and goalkeeper successfully block them. The scene ends with a player from the orange team scoring a goal."
+    },
+    {
+        "scene_id": "scene_0020",
+        "start_time": "00:45:30",
+        "end_time": "00:47:03",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "joy",
+                "celebration",
+                "disappointment",
+                "anxiety",
+                "tension"
+            ],
+            "themes": [
+                "victory",
+                "defeat",
+                "controversy",
+                "sportsmanship"
+            ],
+            "actions": [
+                "celebrating",
+                "requesting review",
+                "reviewing footage",
+                "announcing decision",
+                "hugging"
+            ],
+            "objects": [
+                "scoreboard",
+                "soccer ball",
+                "jersey",
+                "VAR monitor",
+                "whistle",
+                "trophies"
+            ],
+            "characters": [
+                "female soccer players",
+                "coaches",
+                "referee",
+                "commentators"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium",
+            "arena",
+            "commentary booth"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "goal celebration",
+            "VAR review",
+            "soccer match",
+            "sports drama",
+            "team celebration",
+            "referee decision"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.97,
+        "description": "Following a goal, the orange team (FC 액셔니스타) celebrates enthusiastically, while the light green team (FC 발라드림) shows disappointment. The score updates to 2-4. The light green team's coach immediately requests an \"On Field Review\" (VAR) to check if the ball went out of bounds before the goal was scored. The referee reviews the footage. The players wait anxiously. The referee announces the goal is valid. The orange team celebrates again. The scene transitions to a sponsor's logo (Adidas)."
+    },
+    {
+        "scene_id": "scene_0021",
+        "start_time": "00:47:03",
+        "end_time": "00:48:48",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tense",
+                "determined",
+                "hopeful",
+                "joyful",
+                "excited"
+            ],
+            "themes": [
+                "competition",
+                "perseverance",
+                "teamwork",
+                "comeback"
+            ],
+            "actions": [
+                "running",
+                "kicking",
+                "dribbling",
+                "shooting",
+                "blocking",
+                "hugging",
+                "cheering",
+                "celebrating"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "jersey",
+                "scoreboard",
+                "trophies"
+            ],
+            "characters": [
+                "female soccer players",
+                "coach",
+                "spectators"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS",
+                "Incrediwear"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "women's soccer",
+            "futsal",
+            "goal",
+            "comeback",
+            "competition"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "In a tense indoor soccer match, the team in light green jerseys, down 2-4, encourages each other. After a series of passes and a blocked shot, a player named Minseo scores a goal, bringing the score to 3-4. The team celebrates joyfully, hugging each other as the crowd cheers and the coach looks on."
+    },
+    {
+        "scene_id": "scene_0022",
+        "start_time": "00:48:48",
+        "end_time": "00:50:18",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tense",
+                "focused",
+                "anxious",
+                "disappointed",
+                "hopeful"
+            ],
+            "themes": [
+                "competition",
+                "clutch moment",
+                "teamwork"
+            ],
+            "actions": [
+                "coaching",
+                "dribbling",
+                "passing",
+                "shooting",
+                "blocking",
+                "running"
+            ],
+            "objects": [
+                "soccer ball",
+                "goal",
+                "scoreboard",
+                "jersey"
+            ],
+            "characters": [
+                "female soccer players",
+                "coach",
+                "referee"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS",
+                "Incrediwear"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "women's soccer",
+            "futsal",
+            "close game",
+            "tense moment",
+            "missed shot"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.94,
+        "description": "With the score at 3-4, the game is incredibly tense. The coaches shout instructions and the players on both teams are focused. The team in light green mounts an attack, culminating in a powerful shot on goal by a player named Seogi. The goalkeeper makes a crucial save, and the shooter reacts with disappointment as the play continues."
+    },
+    {
+        "scene_id": "scene_0023",
+        "start_time": "00:50:18",
+        "end_time": "00:52:29",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tension",
+                "excitement",
+                "joy",
+                "disappointment",
+                "celebration"
+            ],
+            "themes": [
+                "competition",
+                "sportsmanship",
+                "victory",
+                "defeat"
+            ],
+            "actions": [
+                "playing soccer",
+                "running",
+                "kicking",
+                "scoring a goal",
+                "celebrating",
+                "coaching"
+            ],
+            "objects": [
+                "soccer ball",
+                "soccer goal",
+                "jersey",
+                "scoreboard",
+                "bench"
+            ],
+            "characters": [
+                "female soccer players",
+                "coaches",
+                "referee",
+                "spectators"
+            ],
+            "weather": [],
+            "brands": [
+                "Adidas",
+                "SBS"
+            ]
+        },
+        "locations": [
+            "indoor soccer stadium",
+            "soccer field"
+        ],
+        "genre": "sports",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "women's soccer",
+            "indoor soccer",
+            "final moments",
+            "goal",
+            "victory celebration",
+            "FC Actionista",
+            "FC Balladream"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.98,
+        "description": "The final moments of an intense women's indoor soccer match. The team in orange, FC Actionista, is leading 4-3. They score a final goal, bringing the score to 5-3. The players celebrate their victory enthusiastically, hugging each other and cheering with the crowd. The opposing team in light green, FC Balladream, looks disappointed. The game ends, and the teams show sportsmanship."
+    }
+]

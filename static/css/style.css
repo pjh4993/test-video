@@ -1,0 +1,26 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.video-container {
+  margin-bottom: 10px;
+}
+
+.timeline div:hover {
+  opacity: 0.7;
+  cursor: pointer;
+}
+.info-panel table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.info-panel td, .info-panel th {
+  border: 1px solid #ddd;
+  padding: 4px 8px;
+  vertical-align: top;
+}
+.info-panel pre {
+  margin: 0;
+  white-space: pre-wrap;
+}

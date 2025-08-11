@@ -1,0 +1,2300 @@
+[
+    {
+        "scene_id": "scene_0000",
+        "start_time": "00:00:00",
+        "end_time": "00:02:05",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tense",
+                "serious",
+                "anxious"
+            ],
+            "themes": [
+                "workplace hierarchy",
+                "job interview",
+                "proving oneself"
+            ],
+            "actions": [
+                "driving",
+                "talking",
+                "questioning"
+            ],
+            "objects": [
+                "car",
+                "seatbelt",
+                "briefcase",
+                "documents",
+                "boxes"
+            ],
+            "characters": [
+                "boss",
+                "intern"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "car interior",
+            "city street"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "car conversation",
+            "job interview",
+            "boss and employee",
+            "workplace tension",
+            "first day"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A tense conversation takes place inside a moving car. A senior manager is driving and intensely questioning a new, younger employee about his lack of qualifications and experience. The back seat of the car is cluttered with boxes and papers. The new employee appears nervous but tries to convince his new boss of his commitment and potential for hard work."
+    },
+    {
+        "scene_id": "scene_0001",
+        "start_time": "00:02:05",
+        "end_time": "00:04:02",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "determined",
+                "focused",
+                "overwhelmed",
+                "nostalgic"
+            ],
+            "themes": [
+                "problem-solving",
+                "diligence",
+                "first task",
+                "past shaping the present"
+            ],
+            "actions": [
+                "working on computer",
+                "organizing files",
+                "writing",
+                "thinking",
+                "flashback"
+            ],
+            "objects": [
+                "computer",
+                "desk",
+                "office cubicle",
+                "pen",
+                "paper",
+                "keyboard"
+            ],
+            "characters": [
+                "intern",
+                "colleague",
+                "boss",
+                "young boy"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "cubicle",
+            "child's room"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office work",
+            "file organization",
+            "first job",
+            "diligence",
+            "flashback",
+            "proving ability"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "The scene shifts to an office where the new employee is faced with a chaotic computer desktop full of disorganized files. After a moment of being overwhelmed, he begins to methodically organize the information, recalling a time in his childhood when he did the same. A senior colleague questions his unconventional approach, but his boss observes with interest."
+    },
+    {
+        "scene_id": "scene_0002",
+        "start_time": "00:04:02",
+        "end_time": "00:08:05",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "melancholy",
+                "loneliness",
+                "determination",
+                "anxiety"
+            ],
+            "themes": [
+                "isolation",
+                "past vs present",
+                "struggle",
+                "corporate life",
+                "fitting in"
+            ],
+            "actions": [
+                "using a computer",
+                "walking",
+                "observing",
+                "riding an elevator",
+                "reading"
+            ],
+            "objects": [
+                "computer",
+                "book",
+                "office cubicle",
+                "elevator",
+                "business attire",
+                "desk"
+            ],
+            "characters": [
+                "Jang Geu-rae",
+                "Oh Sang-shik",
+                "colleagues"
+            ],
+            "weather": [],
+            "brands": [
+                "tvN"
+            ]
+        },
+        "locations": [
+            "office",
+            "conference room",
+            "city street",
+            "elevator",
+            "child's room"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office drama",
+            "intern",
+            "isolation",
+            "flashback",
+            "corporate culture",
+            "loneliness"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "The scene contrasts the main character's past as a focused young Go player with his present reality as an isolated office intern. Flashbacks show him studying intensely on an old computer. In the present, he navigates a bustling office and crowded city streets, feeling disconnected from his peers. The scene concludes with a tense encounter in an elevator with his superior, highlighting his feelings of alienation in the corporate world."
+    },
+    {
+        "scene_id": "scene_0003",
+        "start_time": "00:08:05",
+        "end_time": "00:10:16",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tense",
+                "desperate",
+                "frustration"
+            ],
+            "themes": [
+                "workplace conflict",
+                "nepotism",
+                "mentorship"
+            ],
+            "actions": [
+                "talking",
+                "confronting"
+            ],
+            "objects": [
+                "elevator",
+                "suit",
+                "employee ID badge"
+            ],
+            "characters": [
+                "young employee",
+                "older superior"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "elevator",
+            "office building"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office politics",
+            "confrontation",
+            "workplace hierarchy",
+            "intern",
+            "manager"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "A young employee confronts his stern superior in an elevator, asking for a chance to be taught and prove himself. The superior dismisses him, citing his lack of qualification and reliance on connections. The scene is filled with tension and ends with the superior leaving the younger man looking defeated as the elevator doors open to the office lobby."
+    },
+    {
+        "scene_id": "scene_0004",
+        "start_time": "00:10:16",
+        "end_time": "00:12:41",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "determination",
+                "frustration",
+                "focus"
+            ],
+            "themes": [
+                "hard work",
+                "self-improvement",
+                "learning"
+            ],
+            "actions": [
+                "studying",
+                "working",
+                "reading",
+                "scolding",
+                "giving instructions"
+            ],
+            "objects": [
+                "desk",
+                "computer",
+                "documents",
+                "book",
+                "smartphone"
+            ],
+            "characters": [
+                "young employee",
+                "older superior",
+                "office colleagues"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "home"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office life",
+            "studying hard",
+            "workplace challenges",
+            "intern",
+            "learning on the job"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "Back in the office, the superior scolds the young employee and assigns him tasks. Determined, the employee is shown studying intensely, both at work and at home late at night. Later, the superior quizzes him on business terminology, and the employee answers correctly, showing his dedication and effort to learn."
+    },
+    {
+        "scene_id": "scene_0005",
+        "start_time": "00:12:41",
+        "end_time": "00:19:10",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tense",
+                "anxious",
+                "competitive",
+                "humor"
+            ],
+            "themes": [
+                "corporate life",
+                "mentorship",
+                "competition",
+                "professional development"
+            ],
+            "actions": [
+                "talking",
+                "presenting",
+                "practicing",
+                "listening",
+                "writing"
+            ],
+            "objects": [
+                "desk",
+                "computer",
+                "pen",
+                "briefcase",
+                "microphone",
+                "projector screen",
+                "notebook",
+                "fabric swatches"
+            ],
+            "characters": [
+                "junior employee",
+                "senior employee",
+                "competitor",
+                "executives"
+            ],
+            "weather": [],
+            "brands": [
+                "ONE INTERNATIONAL"
+            ]
+        },
+        "locations": [
+            "office",
+            "conference room"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office",
+            "presentation",
+            "internship",
+            "competition",
+            "sales pitch",
+            "mentorship",
+            "business"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "An intern practices his presentation late at night in the office, where his manager gives him advice. Later, in a competitive presentation against a rival, he must 'sell' an item. His rival presents fabric swatches and a notebook with field notes, revealing a moment of misconduct. The intern cleverly deconstructs the rival's pitch, offering to buy only the valuable notebook and then proposes they work together, impressing the judges."
+    },
+    {
+        "scene_id": "scene_0006",
+        "start_time": "00:19:10",
+        "end_time": "00:21:35",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tense",
+                "curious",
+                "serious"
+            ],
+            "themes": [
+                "corporate life",
+                "competition",
+                "ingenuity"
+            ],
+            "actions": [
+                "presenting",
+                "speaking",
+                "selling",
+                "listening"
+            ],
+            "objects": [
+                "microphone",
+                "slipper",
+                "suit",
+                "laptop",
+                "projector screen",
+                "conference table"
+            ],
+            "characters": [
+                "male presenter",
+                "male intern",
+                "corporate executives"
+            ],
+            "weather": [],
+            "brands": [
+                "tvN"
+            ]
+        },
+        "locations": [
+            "conference room",
+            "office building"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "corporate presentation",
+            "sales pitch",
+            "internship",
+            "office politics",
+            "unconventional idea"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "In a corporate conference room, a young intern gives a presentation to a panel of executives. He unconventionally attempts to sell a used office slipper to his colleague, framing it as a 'combat boot' for the 'office battlefield'. The scene alternates between his passionate pitch, his colleague's bewildered expression, and the intrigued reactions of the judging panel."
+    },
+    {
+        "scene_id": "scene_0007",
+        "start_time": "00:21:35",
+        "end_time": "00:22:18",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tense",
+                "confrontational",
+                "serious"
+            ],
+            "themes": [
+                "debate",
+                "corporate culture",
+                "perspective"
+            ],
+            "actions": [
+                "debating",
+                "speaking",
+                "refuting",
+                "listening"
+            ],
+            "objects": [
+                "microphone",
+                "suit",
+                "slipper",
+                "conference table"
+            ],
+            "characters": [
+                "male interns",
+                "corporate executives"
+            ],
+            "weather": [],
+            "brands": [
+                "tvN"
+            ]
+        },
+        "locations": [
+            "conference room",
+            "office building"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "rebuttal",
+            "corporate debate",
+            "work culture",
+            "intern competition",
+            "public speaking"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "start",
+        "confidence_score": 0.93,
+        "description": "The other intern takes the microphone to deliver a rebuttal. He passionately argues against the presenter's metaphor, contrasting the realities of manual labor with office work and firmly states he will not buy the 'battle slipper.' The presenter listens intently, preparing for the next stage of their debate."
+    },
+    {
+        "scene_id": "scene_0008",
+        "start_time": "00:22:18",
+        "end_time": "00:26:05",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tension",
+                "passion",
+                "seriousness",
+                "determination"
+            ],
+            "themes": [
+                "corporate life",
+                "professional conflict",
+                "ambition",
+                "philosophy"
+            ],
+            "actions": [
+                "presenting",
+                "speaking",
+                "listening",
+                "thinking",
+                "arguing"
+            ],
+            "objects": [
+                "microphone",
+                "laptop",
+                "suit",
+                "tie",
+                "glasses",
+                "projector screen",
+                "Go board"
+            ],
+            "characters": [
+                "young businessman",
+                "rival colleague",
+                "executives",
+                "office workers"
+            ],
+            "weather": [],
+            "brands": [
+                "tvN"
+            ]
+        },
+        "locations": [
+            "conference room",
+            "office"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "corporate presentation",
+            "office politics",
+            "speech",
+            "business strategy",
+            "Go game",
+            "internship"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A young man gives a passionate presentation in a conference room, challenging the established views of his superiors. The scene intercuts his speech with the reactions of skeptical executives, busy office workers, and flashbacks to a Go game, drawing parallels between business strategy and the ancient board game."
+    },
+    {
+        "scene_id": "scene_0009",
+        "start_time": "00:26:05",
+        "end_time": "00:26:58",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tension",
+                "anxiety",
+                "anticipation",
+                "seriousness"
+            ],
+            "themes": [
+                "corporate hierarchy",
+                "office politics",
+                "mentorship"
+            ],
+            "actions": [
+                "walking",
+                "bowing",
+                "talking",
+                "waiting"
+            ],
+            "objects": [
+                "suit",
+                "tie",
+                "elevator",
+                "briefcase"
+            ],
+            "characters": [
+                "executives",
+                "department head",
+                "young employee",
+                "supervisor"
+            ],
+            "weather": [],
+            "brands": [
+                "tvN",
+                "ONE"
+            ]
+        },
+        "locations": [
+            "office building hallway",
+            "elevator lobby"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office hierarchy",
+            "aftermath",
+            "corporate culture",
+            "supervisor",
+            "intern",
+            "elevator"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.93,
+        "description": "After the presentation, executives leave the room. A department head speaks with a senior executive, then instructs a young employee to follow him. A supervisor then approaches the presenter and asks him to come along, creating a moment of tension and anticipation near the elevators."
+    },
+    {
+        "scene_id": "scene_0010",
+        "start_time": "00:26:58",
+        "end_time": "00:27:53",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "serious",
+                "tense"
+            ],
+            "themes": [
+                "office politics",
+                "judgment"
+            ],
+            "actions": [
+                "talking",
+                "sitting",
+                "drinking"
+            ],
+            "objects": [
+                "table",
+                "chair",
+                "paper cup",
+                "microwave"
+            ],
+            "characters": [
+                "office colleagues"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "break room"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office talk",
+            "colleagues",
+            "gossip",
+            "break time"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "In an office break room, three colleagues are having a serious discussion about another employee. The atmosphere is tense as they analyze the situation, with one man drinking from a paper cup while another listens intently."
+    },
+    {
+        "scene_id": "scene_0011",
+        "start_time": "00:27:53",
+        "end_time": "00:29:50",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "stress",
+                "pressure",
+                "hope",
+                "gratitude"
+            ],
+            "themes": [
+                "workplace pressure",
+                "support",
+                "redemption"
+            ],
+            "actions": [
+                "meeting",
+                "questioning",
+                "writing",
+                "passing a note"
+            ],
+            "objects": [
+                "conference table",
+                "laptop",
+                "microphone",
+                "note"
+            ],
+            "characters": [
+                "senior employee",
+                "junior employee",
+                "executives"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "conference room",
+            "office"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "meeting",
+            "corporate",
+            "support",
+            "helping",
+            "pressure"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.98,
+        "description": "A senior employee is under intense pressure during a formal disciplinary meeting. A junior colleague discreetly passes him a supportive note, which gives him the courage to face his superiors. The moment is highlighted by a fantasy sequence where the senior employee sees the junior colleague as an angel."
+    },
+    {
+        "scene_id": "scene_0012",
+        "start_time": "00:29:50",
+        "end_time": "00:30:50",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "gratitude",
+                "sincerity",
+                "relief"
+            ],
+            "themes": [
+                "appreciation",
+                "colleague relationships"
+            ],
+            "actions": [
+                "talking",
+                "walking",
+                "thanking",
+                "bowing"
+            ],
+            "objects": [
+                "office building",
+                "lanyard"
+            ],
+            "characters": [
+                "office colleagues"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "outside office building"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "thank you",
+            "gratitude",
+            "colleague",
+            "respect",
+            "office life"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "Outside the office, the senior employee who was in trouble approaches his junior colleague to sincerely thank him for his help. The junior colleague humbly bows in response, while another colleague looks on from a distance."
+    },
+    {
+        "scene_id": "scene_0013",
+        "start_time": "00:30:50",
+        "end_time": "00:41:46",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tension",
+                "frustration",
+                "anger",
+                "seriousness"
+            ],
+            "themes": [
+                "workplace conflict",
+                "hierarchy",
+                "professionalism"
+            ],
+            "actions": [
+                "talking",
+                "arguing",
+                "working",
+                "handing documents"
+            ],
+            "objects": [
+                "computer",
+                "desk",
+                "office supplies",
+                "documents",
+                "glasses"
+            ],
+            "characters": [
+                "office workers",
+                "senior employee",
+                "junior employee"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office conflict",
+            "workplace drama",
+            "new employee",
+            "seniority",
+            "argument"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "The scene takes place in a corporate office where a junior employee confronts his senior about being sidelined and given menial tasks. The conversation becomes a tense argument about work procedures, respect, and the junior employee's eagerness to contribute meaningfully. The senior employee dismisses the junior's complaints, citing his inexperience and improper approach. The scene ends with the frustrated junior employee returning to his desk, determined to prove himself."
+    },
+    {
+        "scene_id": "scene_0014",
+        "start_time": "00:41:46",
+        "end_time": "00:42:41",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "disappointment",
+                "seriousness",
+                "determination"
+            ],
+            "themes": [
+                "office life",
+                "workplace conflict",
+                "ambition"
+            ],
+            "actions": [
+                "talking",
+                "walking",
+                "sitting",
+                "using a phone",
+                "writing"
+            ],
+            "objects": [
+                "suit",
+                "tie",
+                "glasses",
+                "desk",
+                "smartphone",
+                "planner"
+            ],
+            "characters": [
+                "male colleagues"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office",
+            "workplace",
+            "colleagues",
+            "phone call",
+            "scheduling"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.94,
+        "description": "Two male colleagues have a tense conversation in an office. One walks away, leaving the other looking disappointed. The remaining man returns to his cubicle, sits down, and makes a phone call while checking his planner to schedule an appointment."
+    },
+    {
+        "scene_id": "scene_0015",
+        "start_time": "00:42:41",
+        "end_time": "00:43:58",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "stress",
+                "pressure",
+                "seriousness",
+                "tension"
+            ],
+            "themes": [
+                "workplace responsibility",
+                "office politics",
+                "leaving a job"
+            ],
+            "actions": [
+                "talking",
+                "using a phone",
+                "walking",
+                "drinking"
+            ],
+            "objects": [
+                "documents",
+                "office supplies",
+                "water cooler",
+                "paper cup",
+                "desk phone",
+                "smartphone",
+                "briefcase",
+                "truck"
+            ],
+            "characters": [
+                "male colleagues",
+                "manager"
+            ],
+            "weather": [
+                "sunny"
+            ],
+            "brands": [
+                "Maxim"
+            ]
+        },
+        "locations": [
+            "office",
+            "street",
+            "industrial area"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office",
+            "urgent task",
+            "manager",
+            "phone call",
+            "pressure",
+            "resignation"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "A colleague informs another about an urgent task because their manager is absent. The scene cuts between the employee in the office, who is now on the phone with the manager, and the manager who is walking outside in an industrial area. The manager reluctantly assigns the task to the employee, questioning his commitment as he is planning to quit."
+    },
+    {
+        "scene_id": "scene_0016",
+        "start_time": "00:43:58",
+        "end_time": "00:47:19",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "stress",
+                "determination",
+                "frustration",
+                "confusion"
+            ],
+            "themes": [
+                "office life",
+                "corporate culture",
+                "problem-solving",
+                "mentorship"
+            ],
+            "actions": [
+                "talking on the phone",
+                "typing",
+                "working on computer",
+                "reviewing documents",
+                "walking"
+            ],
+            "objects": [
+                "computer",
+                "laptop",
+                "documents",
+                "telephone",
+                "desk",
+                "watch"
+            ],
+            "characters": [
+                "male office worker",
+                "female office worker",
+                "male manager"
+            ],
+            "weather": [],
+            "brands": [
+                "tvN",
+                "Microsoft Excel"
+            ]
+        },
+        "locations": [
+            "office"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office",
+            "corporate",
+            "work",
+            "stress",
+            "rookie",
+            "intern",
+            "document approval",
+            "teamwork"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "A fast-paced montage shows a diligent office worker focused on his tasks, making phone calls, and working on a spreadsheet. He submits a document for approval online, but it gets rejected without a clear reason. He discusses the issue with colleagues over the phone and in person. A female colleague brings him a document, and a senior manager comes over to his desk to explain the mistake in the document format, pointing out missing calculations. The manager then leaves after giving him advice."
+    },
+    {
+        "scene_id": "scene_0017",
+        "start_time": "00:47:14",
+        "end_time": "00:50:48",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "stress",
+                "anxiety",
+                "focus"
+            ],
+            "themes": [
+                "office life",
+                "workplace pressure",
+                "professional development"
+            ],
+            "actions": [
+                "talking on the phone",
+                "working at a desk",
+                "writing",
+                "receiving feedback"
+            ],
+            "objects": [
+                "office desk",
+                "landline phone",
+                "laptop",
+                "documents",
+                "pen",
+                "smartphone",
+                "cubicle"
+            ],
+            "characters": [
+                "junior employee",
+                "boss",
+                "colleague"
+            ],
+            "weather": [
+                "sunny"
+            ],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "park"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "corporate",
+            "office work",
+            "phone call",
+            "criticism",
+            "employee",
+            "report",
+            "pressure",
+            "business",
+            "mentorship"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "In a corporate office, a junior employee is critiqued by two different superiors about a report he created. First, he receives a detailed phone call from his boss outlining necessary corrections, which he diligently notes down. Immediately after, another colleague points out that his writing style is too wordy. The scene captures the pressure and learning curve of a new employee."
+    },
+    {
+        "scene_id": "scene_0018",
+        "start_time": "00:50:48",
+        "end_time": "00:54:00",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "concentration",
+                "determination",
+                "satisfaction"
+            ],
+            "themes": [
+                "office life",
+                "mentorship",
+                "problem-solving",
+                "hard work"
+            ],
+            "actions": [
+                "working",
+                "writing",
+                "editing",
+                "thinking",
+                "talking",
+                "walking"
+            ],
+            "objects": [
+                "document",
+                "pen",
+                "desk",
+                "computer",
+                "wristwatch",
+                "office chair",
+                "bench"
+            ],
+            "characters": [
+                "office workers",
+                "colleagues"
+            ],
+            "weather": [
+                "daytime"
+            ],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "courtyard"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office",
+            "work",
+            "colleague",
+            "document",
+            "editing",
+            "mentorship",
+            "problem-solving",
+            "corporate life"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "A junior office worker is given a document by his senior. He diligently works on it, first outside on a patio and then back at his desk, meticulously editing the text. After presenting his work and receiving approval from his senior, he feels a sense of accomplishment and satisfaction. The scene concludes with him walking out of the office building."
+    },
+    {
+        "scene_id": "scene_0019",
+        "start_time": "00:54:00",
+        "end_time": "00:55:55",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "serious",
+                "tense",
+                "contemplative"
+            ],
+            "themes": [
+                "workplace rivalry",
+                "professional ethics",
+                "motivation",
+                "mentorship"
+            ],
+            "actions": [
+                "talking",
+                "sitting",
+                "drinking",
+                "walking"
+            ],
+            "objects": [
+                "beer can",
+                "business suit",
+                "glasses"
+            ],
+            "characters": [
+                "male colleagues"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "cityscape at night",
+            "balcony"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office politics",
+            "colleagues",
+            "night conversation",
+            "career advice",
+            "city lights"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "Two male colleagues have a serious conversation on a balcony at night with city lights in the background. One man lectures the other about the importance and complexity of his work, comparing their different roles and perspectives within the company. The scene is tense and contemplative, ending with one man walking away."
+    },
+    {
+        "scene_id": "scene_0020",
+        "start_time": "00:55:55",
+        "end_time": "00:57:19",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "annoyance",
+                "frustration",
+                "condescension"
+            ],
+            "themes": [
+                "workplace dynamics",
+                "unsolicited advice",
+                "office politics"
+            ],
+            "actions": [
+                "talking on the phone",
+                "teaching",
+                "listening",
+                "working at a desk"
+            ],
+            "objects": [
+                "desk",
+                "computer",
+                "telephone",
+                "office chair",
+                "pen",
+                "paperwork"
+            ],
+            "characters": [
+                "male colleagues"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "cubicle"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office",
+            "cubicle",
+            "German language",
+            "pronunciation",
+            "colleague interaction"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.93,
+        "description": "In an office, one colleague, after a successful phone call in German, is patronizingly corrected on his pronunciation by another colleague. The first colleague becomes visibly frustrated and annoyed by the unsolicited and condescending lesson."
+    },
+    {
+        "scene_id": "scene_0021",
+        "start_time": "00:57:19",
+        "end_time": "01:01:33",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "shock",
+                "sadness",
+                "empathy",
+                "joy",
+                "anger"
+            ],
+            "themes": [
+                "office politics",
+                "farewell",
+                "mentorship",
+                "corporate life",
+                "conflict"
+            ],
+            "actions": [
+                "reading",
+                "shaking hands",
+                "bowing",
+                "walking",
+                "talking",
+                "arguing"
+            ],
+            "objects": [
+                "documents",
+                "office supplies",
+                "computer",
+                "telephone",
+                "desk",
+                "gift bag"
+            ],
+            "characters": [
+                "office workers",
+                "manager",
+                "subordinates"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "office corridor"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office politics",
+            "farewell",
+            "corporate life",
+            "confrontation",
+            "montage"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.88,
+        "description": "A montage of scenes depicting the emotional turmoil in an office after a personnel change. A manager bids farewell to his team with handshakes and supportive gestures. The scene flashes through various moments including a new employee's introduction, a successful business call, a heated argument between colleagues, and the team's subsequent quiet resolve. The overall tone is a mix of sadness, empathy, and workplace tension."
+    },
+    {
+        "scene_id": "scene_0022",
+        "start_time": "01:01:33",
+        "end_time": "01:02:08",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "serious",
+                "contemplative"
+            ],
+            "themes": [
+                "mentorship",
+                "guidance",
+                "teamwork",
+                "adversity"
+            ],
+            "actions": [
+                "standing",
+                "looking",
+                "talking",
+                "listening"
+            ],
+            "objects": [],
+            "characters": [
+                "manager",
+                "subordinates"
+            ],
+            "weather": [
+                "hazy"
+            ],
+            "brands": []
+        },
+        "locations": [
+            "rooftop",
+            "helipad",
+            "cityscape"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "rooftop",
+            "cityscape",
+            "sunset",
+            "mentorship",
+            "serious conversation"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "A manager stands with two of his subordinates on a rooftop helipad overlooking a vast cityscape at sunset. He gives them serious advice about the challenges ahead, and they listen intently. The mood is somber and contemplative as they prepare to face future difficulties together."
+    },
+    {
+        "scene_id": "scene_0023",
+        "start_time": "01:02:08",
+        "end_time": "01:04:11",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "anger",
+                "tension",
+                "shame",
+                "fear"
+            ],
+            "themes": [
+                "workplace conflict",
+                "power dynamics",
+                "mentorship"
+            ],
+            "actions": [
+                "talking",
+                "arguing",
+                "scolding",
+                "apologizing",
+                "walking"
+            ],
+            "objects": [
+                "office desk",
+                "computer",
+                "papers",
+                "whiteboard",
+                "office chair"
+            ],
+            "characters": [
+                "boss",
+                "junior employee"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office conflict",
+            "corporate life",
+            "reprimand",
+            "boss",
+            "intern"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "The scene transitions from a rooftop to an office where a senior employee angrily confronts a junior employee. The junior employee apologizes for a mistake he made, looking ashamed. The boss scolds him, throwing papers in frustration and lecturing him about his responsibilities as a new employee before sarcastically mocking him."
+    },
+    {
+        "scene_id": "scene_0024",
+        "start_time": "01:04:11",
+        "end_time": "01:11:22",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tension",
+                "determination",
+                "seriousness"
+            ],
+            "themes": [
+                "corporate politics",
+                "corruption",
+                "business proposal"
+            ],
+            "actions": [
+                "presenting",
+                "speaking",
+                "listening"
+            ],
+            "objects": [
+                "microphone",
+                "projector screen",
+                "laptops",
+                "conference table",
+                "water bottles"
+            ],
+            "characters": [
+                "Oh Sang-sik",
+                "Jang Geu-rae",
+                "company executives",
+                "colleagues"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "conference room"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "presentation",
+            "business proposal",
+            "corporate corruption",
+            "office politics",
+            "board meeting"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "In a tense conference room, an employee gives a presentation to executives, exposing past corruption scandals. The executives react with annoyance and suspicion. The presenter then transitions to a new business proposal, a project previously dropped due to a scandal, and introduces the intern, Jang Geu-rae, as its originator, surprising the room."
+    },
+    {
+        "scene_id": "scene_0025",
+        "start_time": "01:12:27",
+        "end_time": "01:14:08",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "disappointment",
+                "anxiety",
+                "hopelessness"
+            ],
+            "themes": [
+                "workplace inequality",
+                "corporate reality",
+                "ambition vs. reality"
+            ],
+            "actions": [
+                "walking",
+                "working",
+                "talking",
+                "listening"
+            ],
+            "objects": [
+                "office desk",
+                "computer",
+                "office chair",
+                "documents",
+                "world map",
+                "telephone"
+            ],
+            "characters": [
+                "contract employee",
+                "manager",
+                "colleagues"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "meeting room",
+            "office cubicle"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office life",
+            "contract worker",
+            "job insecurity",
+            "corporate culture",
+            "disappointment",
+            "reality check"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "A young contract employee, after a recent success, walks through the office feeling the disparity with his permanent colleagues. His manager calls him into a meeting room and delivers a harsh reality check, explaining that despite his good work, company policy and competition make his chances of becoming a permanent employee virtually non-existent, leaving him dejected."
+    },
+    {
+        "scene_id": "scene_0026",
+        "start_time": "01:16:30",
+        "end_time": "01:20:22",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "determination",
+                "anxiety",
+                "dejection",
+                "perseverance"
+            ],
+            "themes": [
+                "workplace struggle",
+                "mentorship",
+                "sales challenge",
+                "proving oneself"
+            ],
+            "actions": [
+                "talking",
+                "giving instructions",
+                "selling",
+                "walking",
+                "making a phone call",
+                "kneeling"
+            ],
+            "objects": [
+                "office desk",
+                "smartphone",
+                "money",
+                "subway",
+                "socks",
+                "plastic bag"
+            ],
+            "characters": [
+                "young male employee",
+                "older male supervisor",
+                "male colleagues",
+                "subway passengers"
+            ],
+            "weather": [],
+            "brands": [
+                "tvN",
+                "Bankers Box"
+            ]
+        },
+        "locations": [
+            "office",
+            "city street",
+            "subway"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "intern",
+            "sales challenge",
+            "proving oneself",
+            "street sales",
+            "rejection",
+            "workplace drama"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "start",
+        "confidence_score": 0.95,
+        "description": "A senior employee challenges a junior contract worker by giving him money and tasking him with selling items to prove his business acumen. The junior employee then attempts to sell socks and other goods on the street and in a subway, facing rejection from passengers, while his colleagues discuss his progress."
+    },
+    {
+        "scene_id": "scene_0027",
+        "start_time": "01:20:22",
+        "end_time": "01:21:04",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "determination",
+                "somber",
+                "introspective"
+            ],
+            "themes": [
+                "perseverance",
+                "self-reflection",
+                "realization"
+            ],
+            "actions": [
+                "walking",
+                "carrying bags",
+                "thinking"
+            ],
+            "objects": [
+                "suit",
+                "tie",
+                "plastic bags"
+            ],
+            "characters": [
+                "young male employee"
+            ],
+            "weather": [],
+            "brands": [
+                "tvN"
+            ]
+        },
+        "locations": [
+            "stairwell",
+            "office hallway"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "reflection",
+            "realization",
+            "challenge",
+            "game",
+            "staircase"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.93,
+        "description": "After a day of struggle, the young employee walks up a staircase and through an office hallway, carrying his unsold items. Through an internal monologue, he reflects on his lack of preparation for the challenge, likening it to a game that has already started."
+    },
+    {
+        "scene_id": "scene_0028",
+        "start_time": "01:21:04",
+        "end_time": "01:21:16",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "surprise",
+                "joy",
+                "warmth"
+            ],
+            "themes": [
+                "mentorship",
+                "acceptance",
+                "collegiality"
+            ],
+            "actions": [
+                "greeting",
+                "smiling",
+                "talking"
+            ],
+            "objects": [
+                "office attire"
+            ],
+            "characters": [
+                "young male employee",
+                "senior male team member"
+            ],
+            "weather": [],
+            "brands": [
+                "tvN"
+            ]
+        },
+        "locations": [
+            "office"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office greeting",
+            "team leader",
+            "welcome",
+            "smile",
+            "surprise"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "The young employee enters the office and is met by a senior team member who, after a moment of surprise, breaks into a wide, welcoming smile and greets him warmly. The young man bows in return."
+    },
+    {
+        "scene_id": "scene_0029",
+        "start_time": "01:21:16",
+        "end_time": "01:22:13",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "sadness",
+                "regret",
+                "disappointment"
+            ],
+            "themes": [
+                "office politics",
+                "gossip",
+                "unfulfilled potential"
+            ],
+            "actions": [
+                "overhearing",
+                "talking",
+                "standing"
+            ],
+            "objects": [
+                "suit",
+                "glasses",
+                "paper cup"
+            ],
+            "characters": [
+                "office workers",
+                "man in suit"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office hallway"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office",
+            "colleagues",
+            "gossip",
+            "sadness",
+            "regret"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A man in a suit and glasses stands solemnly in an office hallway, overhearing his colleagues talk about his past failures and unfulfilled potential, which causes him visible emotional pain."
+    },
+    {
+        "scene_id": "scene_0030",
+        "start_time": "01:22:13",
+        "end_time": "01:22:57",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "serious",
+                "apologetic",
+                "disappointment"
+            ],
+            "themes": [
+                "work hierarchy",
+                "professional relationship",
+                "failure"
+            ],
+            "actions": [
+                "talking",
+                "carrying bags",
+                "checking watch",
+                "walking away"
+            ],
+            "objects": [
+                "suit",
+                "tie",
+                "glasses",
+                "watch",
+                "plastic bags"
+            ],
+            "characters": [
+                "young employee",
+                "superior"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "subway station"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "subway",
+            "employee",
+            "boss",
+            "serious conversation",
+            "failure",
+            "work"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "In a subway station, a young employee carrying heavy bags reports to his superior, who looks at his watch with a disappointed expression. After a brief, serious exchange, the young man walks away dejectedly."
+    },
+    {
+        "scene_id": "scene_0031",
+        "start_time": "01:22:57",
+        "end_time": "01:24:25",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "desperation",
+                "determination",
+                "camaraderie",
+                "amusement"
+            ],
+            "themes": [
+                "sales",
+                "work struggles",
+                "after-work life"
+            ],
+            "actions": [
+                "walking",
+                "talking",
+                "drinking",
+                "selling"
+            ],
+            "objects": [
+                "suit",
+                "soju bottle",
+                "underwear",
+                "socks",
+                "neon sign"
+            ],
+            "characters": [
+                "salesmen",
+                "colleagues",
+                "superiors"
+            ],
+            "weather": [],
+            "brands": [
+                "Silloam Sauna"
+            ]
+        },
+        "locations": [
+            "city street",
+            "outside a sauna"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "night street",
+            "sauna",
+            "sales",
+            "soju",
+            "colleagues",
+            "selling"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.93,
+        "description": "Two colleagues walk on a street at night and decide to sell their leftover goods outside a sauna. One drinks soju for courage before they encounter their superiors and attempt to sell them underwear and socks, much to their superiors' amusement."
+    },
+    {
+        "scene_id": "scene_0032",
+        "start_time": "01:24:25",
+        "end_time": "01:40:53",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "humor",
+                "camaraderie",
+                "awkwardness",
+                "seriousness"
+            ],
+            "themes": [
+                "office life",
+                "corporate culture",
+                "sales",
+                "mentorship"
+            ],
+            "actions": [
+                "selling",
+                "talking",
+                "drinking",
+                "laughing",
+                "working late"
+            ],
+            "objects": [
+                "suits",
+                "ties",
+                "glasses",
+                "soju bottle",
+                "socks",
+                "underwear",
+                "cash",
+                "office supplies"
+            ],
+            "characters": [
+                "office workers",
+                "interns",
+                "superiors"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "city street",
+            "office"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office comedy",
+            "interns",
+            "sales task",
+            "street sales",
+            "corporate life",
+            "team bonding",
+            "late night work"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.93,
+        "description": "The scene begins with two interns comically selling socks and underwear on the street at night to their superiors. After successfully selling everything, one intern returns to the empty office to report to his boss, who praises him but assigns him a new, difficult report. Later, the two interns have a quiet, serious conversation in the hallway. The scene then shows various interactions among the office workers, highlighting the pressures and dynamics of corporate life."
+    },
+    {
+        "scene_id": "scene_0033",
+        "start_time": "01:40:53",
+        "end_time": "01:42:30",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tension",
+                "worry",
+                "suspense",
+                "seriousness"
+            ],
+            "themes": [
+                "corporate life",
+                "audit",
+                "investigation",
+                "workplace drama"
+            ],
+            "actions": [
+                "walking",
+                "talking",
+                "observing",
+                "working at desk",
+                "answering phone"
+            ],
+            "objects": [
+                "desk",
+                "computer",
+                "files",
+                "landline phone",
+                "office supplies",
+                "world map"
+            ],
+            "characters": [
+                "auditors",
+                "office workers",
+                "manager"
+            ],
+            "weather": [],
+            "brands": [
+                "tvN"
+            ]
+        },
+        "locations": [
+            "corporate office",
+            "cubicles"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office",
+            "corporate",
+            "audit",
+            "investigation",
+            "tension",
+            "headquarters"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "Two serious-looking men in suits, identified as being from headquarters, walk into a busy office, causing a tense atmosphere among the employees. They confront a manager, informing him that they are there to conduct an audit based on a tip-off, leaving the team in a state of shock and worry."
+    },
+    {
+        "scene_id": "scene_0034",
+        "start_time": "01:42:30",
+        "end_time": "01:43:51",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "seriousness",
+                "defensiveness",
+                "confidence",
+                "authority"
+            ],
+            "themes": [
+                "corporate politics",
+                "power dynamics",
+                "hierarchy",
+                "investigation"
+            ],
+            "actions": [
+                "talking on the phone",
+                "reading documents",
+                "meeting",
+                "walking",
+                "bowing"
+            ],
+            "objects": [
+                "desk",
+                "office chair",
+                "bookshelf",
+                "telephone",
+                "documents",
+                "folders"
+            ],
+            "characters": [
+                "senior executive",
+                "auditors",
+                "office workers"
+            ],
+            "weather": [],
+            "brands": [
+                "tvN",
+                "ONE INTERNATIONAL"
+            ]
+        },
+        "locations": [
+            "executive office",
+            "office lobby"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "executive",
+            "office politics",
+            "power play",
+            "meeting",
+            "negotiation",
+            "corporate hierarchy"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "A senior executive is confronted by auditors in his office regarding his business practices. Despite the serious accusations, he remains defensive and confident. The scene concludes with him walking authoritatively through the company lobby, with employees bowing to him, showcasing the corporate power hierarchy."
+    },
+    {
+        "scene_id": "scene_0035",
+        "start_time": "01:43:51",
+        "end_time": "01:45:05",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "defeat",
+                "joy",
+                "nostalgia",
+                "sadness",
+                "resignation"
+            ],
+            "themes": [
+                "success and failure",
+                "corporate life",
+                "consequences",
+                "mentorship",
+                "resignation"
+            ],
+            "actions": [
+                "reviewing documents",
+                "celebrating",
+                "hugging",
+                "packing",
+                "observing"
+            ],
+            "objects": [
+                "desk",
+                "documents",
+                "box",
+                "computer",
+                "office supplies",
+                "laptop"
+            ],
+            "characters": [
+                "manager",
+                "intern"
+            ],
+            "weather": [],
+            "brands": [
+                "tvN",
+                "Samsung"
+            ]
+        },
+        "locations": [
+            "corporate office",
+            "cubicles"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "resignation",
+            "packing desk",
+            "office life",
+            "success",
+            "failure",
+            "flashback"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.97,
+        "description": "A manager sits defeated at his desk. A flashback shows him joyfully celebrating a past success, contrasting with his current reality. He then soberly packs his personal belongings into a box while a young employee watches him, signifying the end of his career at the company."
+    },
+    {
+        "scene_id": "scene_0036",
+        "start_time": "01:45:05",
+        "end_time": "01:46:55",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "somber",
+                "melancholy",
+                "serious"
+            ],
+            "themes": [
+                "mentorship",
+                "corporate life",
+                "perseverance",
+                "hardship"
+            ],
+            "actions": [
+                "talking",
+                "listening",
+                "advising"
+            ],
+            "objects": [
+                "suit",
+                "tie",
+                "office chair",
+                "table",
+                "telephone"
+            ],
+            "characters": [
+                "senior employee",
+                "junior employee"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "meeting room"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office",
+            "meeting room",
+            "businessmen",
+            "serious conversation",
+            "mentorship",
+            "corporate life",
+            "advice"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.98,
+        "description": "In a sterile meeting room, a senior employee gives somber advice to a younger colleague. The conversation is heavy with themes of perseverance and the hardships of corporate life, with the older man appearing weary but encouraging the younger one to endure and win before apologizing."
+    },
+    {
+        "scene_id": "scene_0037",
+        "start_time": "01:46:55",
+        "end_time": "01:50:51",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "serious",
+                "hopeful",
+                "sad",
+                "joy"
+            ],
+            "themes": [
+                "workplace politics",
+                "advocacy",
+                "friendship",
+                "perseverance",
+                "hope"
+            ],
+            "actions": [
+                "typing",
+                "talking",
+                "advocating",
+                "presenting",
+                "working",
+                "crying"
+            ],
+            "objects": [
+                "laptop",
+                "computer",
+                "documents",
+                "office desk",
+                "world map",
+                "projector screen"
+            ],
+            "characters": [
+                "office workers",
+                "colleagues",
+                "intern",
+                "Jang Geu-rae",
+                "Han Seok-yul",
+                "Ahn Young-yi"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "meeting room",
+            "rooftop"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office drama",
+            "corporate life",
+            "contract worker",
+            "permanent position",
+            "friendship",
+            "advocacy",
+            "hope",
+            "workplace"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "A montage unfolds in an office, centered on a colleague's heartfelt email advocating for Jang Geu-rae, a dedicated contract worker, to be promoted to a permanent position. The scene shows various colleagues discussing the situation, recalling Jang Geu-rae's struggles and hard work through flashbacks of presentations and office life. The emotional climax arrives in a meeting where it's announced that skilled contract workers may be converted to permanent roles, bringing a wave of hope and joy to Jang Geu-rae and his supportive team members."
+    },
+    {
+        "scene_id": "scene_0038",
+        "start_time": "01:50:51",
+        "end_time": "01:55:52",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "hopeful",
+                "pensive",
+                "determined"
+            ],
+            "themes": [
+                "perseverance",
+                "mentorship",
+                "office life",
+                "new beginning"
+            ],
+            "actions": [
+                "contemplating",
+                "walking",
+                "talking",
+                "looking at cityscape"
+            ],
+            "objects": [
+                "office desk",
+                "computer",
+                "business suit",
+                "world map",
+                "cityscape"
+            ],
+            "characters": [
+                "rookie employee",
+                "mentor",
+                "office workers"
+            ],
+            "weather": [
+                "clear",
+                "sunrise"
+            ],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "rooftop",
+            "cityscape"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office life",
+            "corporate culture",
+            "perseverance",
+            "mentorship",
+            "sunrise",
+            "city view"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "A montage sequence shows a young office worker reflecting on his challenging yet meaningful journey in the company. Scenes shift from him contemplating in the office, to a chaotic but ultimately successful team moment, and finally to a serene sunrise on the rooftop with his mentor, who offers words of encouragement about enduring and winning in the corporate world."
+    }
+]

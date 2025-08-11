@@ -1,0 +1,1123 @@
+[
+    {
+        "scene_id": "scene_0000",
+        "start_time": "00:00:00",
+        "end_time": "00:00:25",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "joyful"
+            ],
+            "themes": [
+                "introduction",
+                "interview"
+            ],
+            "actions": [
+                "talking",
+                "sitting",
+                "introducing",
+                "bowing"
+            ],
+            "objects": [
+                "chair",
+                "table",
+                "microphone"
+            ],
+            "characters": [
+                "Yoo Jae-suk",
+                "Jo Se-ho",
+                "Kwak Tube",
+                "Wonji"
+            ],
+            "weather": [],
+            "brands": [
+                "You Quiz on the Block",
+                "tvN"
+            ]
+        },
+        "locations": [
+            "studio"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "talk show",
+            "interview",
+            "travel creator",
+            "youtuber"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "In a brightly lit studio, hosts Yoo Jae-suk and Jo Se-ho introduce their guests, travel creators Kwak Tube and Wonji. The guests greet them and introduce themselves to the audience."
+    },
+    {
+        "scene_id": "scene_0001",
+        "start_time": "00:00:25",
+        "end_time": "00:00:54",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "adventurous",
+                "joyful",
+                "excited"
+            ],
+            "themes": [
+                "travel",
+                "adventure"
+            ],
+            "actions": [
+                "traveling",
+                "walking",
+                "driving",
+                "sliding"
+            ],
+            "objects": [
+                "airplane",
+                "car",
+                "backpack",
+                "water slide"
+            ],
+            "characters": [
+                "Kwak Tube"
+            ],
+            "weather": [
+                "sunny"
+            ],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "airport",
+            "Paramaribo",
+            "Suriname",
+            "water park"
+        ],
+        "genre": "travel vlog",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "travel",
+            "adventure",
+            "YouTube",
+            "vlog",
+            "Suriname"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.93,
+        "description": "A montage shows clips from Kwak Tube's travel vlogs. He is seen arriving at an airport in Suriname, riding in a car with a local, and having fun at a water park, showcasing his adventurous travel style."
+    },
+    {
+        "scene_id": "scene_0002",
+        "start_time": "00:00:54",
+        "end_time": "00:01:21",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "calm",
+                "joyful"
+            ],
+            "themes": [
+                "travel",
+                "solo travel",
+                "freedom"
+            ],
+            "actions": [
+                "traveling",
+                "playing flute",
+                "walking",
+                "talking"
+            ],
+            "objects": [
+                "sunglasses",
+                "hat",
+                "flute",
+                "backpack"
+            ],
+            "characters": [
+                "Wonji"
+            ],
+            "weather": [
+                "cloudy",
+                "sunny"
+            ],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "mountains",
+            "riverbank",
+            "field",
+            "coastal town"
+        ],
+        "genre": "travel vlog",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "travel",
+            "YouTube",
+            "solo travel",
+            "nature",
+            "free spirit"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.94,
+        "description": "A montage of travel creator Wonji's vlogs showcases her free-spirited travel style. She is seen in various natural landscapes, such as mountains and by a river, and exploring towns on her own."
+    },
+    {
+        "scene_id": "scene_0003",
+        "start_time": "00:01:21",
+        "end_time": "00:01:44",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "curious",
+                "informative"
+            ],
+            "themes": [
+                "interview",
+                "travel"
+            ],
+            "actions": [
+                "talking",
+                "sitting",
+                "listening"
+            ],
+            "objects": [
+                "chair",
+                "table"
+            ],
+            "characters": [
+                "Yoo Jae-suk",
+                "Jo Se-ho",
+                "Kwak Tube",
+                "Wonji"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "studio"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "talk show",
+            "interview",
+            "travel",
+            "countries",
+            "world traveler"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "Back in the studio, the hosts ask the travel creators how many countries they have visited. Wonji answers 36 countries, and Kwak Tube answers 24 countries, with flag graphics appearing on screen."
+    },
+    {
+        "scene_id": "scene_0004",
+        "start_time": "00:01:44",
+        "end_time": "00:02:25",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "curious",
+                "adventurous"
+            ],
+            "themes": [
+                "interview",
+                "travel",
+                "pop culture"
+            ],
+            "actions": [
+                "talking",
+                "flying",
+                "driving",
+                "walking"
+            ],
+            "objects": [
+                "airplane",
+                "car",
+                "cityscape"
+            ],
+            "characters": [
+                "Kwak Tube",
+                "Yoo Jae-suk",
+                "Jo Se-ho"
+            ],
+            "weather": [
+                "sunny"
+            ],
+            "brands": []
+        },
+        "locations": [
+            "studio",
+            "Suriname",
+            "Chinatown"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "travel",
+            "Suriname",
+            "Narco-Saints",
+            "interview",
+            "Chinatown"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.97,
+        "description": "The hosts ask Kwak Tube about his trip to Suriname, inspired by the drama 'Narco-Saints'. He describes the long journey to get there and shares clips of his visit to Chinatown, noting how peaceful the country is."
+    },
+    {
+        "scene_id": "scene_0005",
+        "start_time": "00:02:25",
+        "end_time": "00:03:32",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "reflective",
+                "inspirational"
+            ],
+            "themes": [
+                "career change",
+                "self-discovery",
+                "motivation"
+            ],
+            "actions": [
+                "talking",
+                "listening",
+                "interviewing"
+            ],
+            "objects": [
+                "chairs",
+                "table",
+                "book",
+                "watch"
+            ],
+            "characters": [
+                "male interviewer",
+                "female travel creator",
+                "male travel creator"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "living room",
+            "studio"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "interview",
+            "travel creator",
+            "career change",
+            "YouTube",
+            "motivation"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "Four people (three men, one woman) are sitting in a well-lit living room, having an interview. The woman is explaining why she quit her job at an architectural firm to become a travel creator. She felt her life was repetitive and wanted to enjoy the process of living rather than just focusing on results. The interviewers are listening attentively."
+    },
+    {
+        "scene_id": "scene_0006",
+        "start_time": "00:03:32",
+        "end_time": "00:04:08",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "informative",
+                "proud"
+            ],
+            "themes": [
+                "career background",
+                "diplomacy",
+                "travel"
+            ],
+            "actions": [
+                "talking",
+                "explaining"
+            ],
+            "objects": [
+                "suit",
+                "tie",
+                "building"
+            ],
+            "characters": [
+                "male travel creator"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "Baku",
+            "Azerbaijan",
+            "embassy",
+            "studio"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "embassy",
+            "Azerbaijan",
+            "diplomat",
+            "career history",
+            "travel creator"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.94,
+        "description": "A male travel creator is talking about his past job. He explains that he majored in Russian and worked as an administrative officer at the South Korean embassy in Azerbaijan. A photo of him in a suit in front of the embassy is shown, followed by a cityscape of Baku, Azerbaijan. The scene cuts back to the interview."
+    },
+    {
+        "scene_id": "scene_0007",
+        "start_time": "00:04:08",
+        "end_time": "00:05:17",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "humorous",
+                "ambitious",
+                "inspirational"
+            ],
+            "themes": [
+                "motivation",
+                "career change",
+                "YouTube",
+                "financial success"
+            ],
+            "actions": [
+                "talking",
+                "laughing",
+                "explaining"
+            ],
+            "objects": [
+                "chair",
+                "glasses"
+            ],
+            "characters": [
+                "male interviewer",
+                "male travel creator",
+                "PaniBottle"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "studio"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "YouTube creator",
+            "PaniBottle",
+            "motivation",
+            "income",
+            "career path",
+            "travel"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "The male travel creator explains how he started his YouTube channel. He met another famous travel YouTuber, PaniBottle, in Azerbaijan and acted as his guide. This experience made him realize his own potential and that he could earn more while traveling the world. The interviewer laughs at his candid motivation."
+    },
+    {
+        "scene_id": "scene_0008",
+        "start_time": "00:05:17",
+        "end_time": "00:06:24",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "humorous",
+                "charming",
+                "cultural"
+            ],
+            "themes": [
+                "travel essentials",
+                "Korean culture",
+                "personal quirks"
+            ],
+            "actions": [
+                "talking",
+                "playing a musical instrument",
+                "laughing"
+            ],
+            "objects": [
+                "danso",
+                "flute",
+                "chair"
+            ],
+            "characters": [
+                "female travel creator",
+                "male interviewer"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "studio"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "danso",
+            "Korean flute",
+            "traditional music",
+            "travel item",
+            "humor",
+            "cultural promotion"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.93,
+        "description": "The female travel creator talks about a unique item she always carries: a danso (a Korean traditional flute). She explains it's portable, can be used for self-defense, and helps promote Korean culture. The interviewer jokingly asks her to play it to attract a crowd. She then plays a short, slightly off-key tune on the danso, and the others react with amusement."
+    },
+    {
+        "scene_id": "scene_0009",
+        "start_time": "00:06:24",
+        "end_time": "00:07:31",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "amusement",
+                "humor",
+                "empathy"
+            ],
+            "themes": [
+                "comedy",
+                "personal anecdotes",
+                "hobbies",
+                "health concerns"
+            ],
+            "actions": [
+                "talking",
+                "laughing",
+                "playing a musical instrument",
+                "showing concern"
+            ],
+            "objects": [
+                "flute",
+                "eyeglasses",
+                "chairs",
+                "table"
+            ],
+            "characters": [
+                "Yoo Jae-suk",
+                "Jo Se-ho",
+                "female guest (Wonji)",
+                "male guest (Joonbin)"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "talk show studio",
+            "indoor setting"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "talk show",
+            "comedy",
+            "You Quiz on the Block",
+            "flute playing",
+            "hair loss",
+            "travel stories"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "In a talk show setting, a female guest (Wonji) plays a flute poorly, which amuses the hosts. They laugh and joke about her 10 years of practice. The conversation then shifts to a male guest (Joonbin) who shares a personal anecdote about experiencing hair loss while traveling and now always carries medication for it."
+    },
+    {
+        "scene_id": "scene_0010",
+        "start_time": "00:07:31",
+        "end_time": "00:08:29",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "amusement",
+                "surprise",
+                "humor"
+            ],
+            "themes": [
+                "travel",
+                "beauty",
+                "makeup",
+                "cultural differences",
+                "content creation"
+            ],
+            "actions": [
+                "talking",
+                "laughing",
+                "showing pictures",
+                "getting makeup done"
+            ],
+            "objects": [
+                "photo board",
+                "pictures",
+                "smartphone",
+                "makeup brushes",
+                "beanie"
+            ],
+            "characters": [
+                "Yoo Jae-suk",
+                "Jo Se-ho",
+                "female guest (Wonji)",
+                "male guest (Joonbin)",
+                "makeup artist"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "talk show studio",
+            "makeup salon"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "travel creator",
+            "makeup transformation",
+            "cultural makeup",
+            "beauty content",
+            "You Quiz on the Block",
+            "Cardi B"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "The female guest, a travel creator, explains she visits makeup shops in different countries to create unique content. She shows photos of herself with distinct makeup styles from India, Mexico, and the USA, causing the hosts to laugh. A clip shows her getting an American-style makeover. When asked about the cost, she reveals it was around 500,000 KRW (about $400 USD), shocking the hosts."
+    },
+    {
+        "scene_id": "scene_0011",
+        "start_time": "00:08:29",
+        "end_time": "00:09:04",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "nostalgia",
+                "friendship",
+                "curiosity"
+            ],
+            "themes": [
+                "travel",
+                "human connection",
+                "kindness",
+                "cultural exchange"
+            ],
+            "actions": [
+                "talking",
+                "reminiscing",
+                "fishing",
+                "teaching",
+                "communicating"
+            ],
+            "objects": [
+                "fishing rod",
+                "bait",
+                "fishing hook",
+                "lake",
+                "pilot hat"
+            ],
+            "characters": [
+                "male guest (Joonbin)",
+                "Uzbek worker"
+            ],
+            "weather": [
+                "cloudy",
+                "overcast"
+            ],
+            "brands": [
+                "The North Face"
+            ]
+        },
+        "locations": [
+            "Russia",
+            "Arctic region",
+            "lakeside"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "memorable travel",
+            "Russia",
+            "fishing",
+            "Uzbekistan",
+            "friendship",
+            "human connection",
+            "travel story"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.94,
+        "description": "A male guest recounts a memorable travel experience. He talks about meeting an Uzbek worker while fishing in Arctic Russia. A video clip shows the guest struggling with his fishing bait, and the Uzbek man kindly approaches to teach him the correct way to hook the bait, forming an unexpected connection."
+    },
+    {
+        "scene_id": "scene_0012",
+        "start_time": "00:09:04",
+        "end_time": "00:10:04",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "gratitude",
+                "kindness",
+                "heartwarming",
+                "friendship"
+            ],
+            "themes": [
+                "generosity",
+                "human connection",
+                "poverty",
+                "gratitude",
+                "making a difference"
+            ],
+            "actions": [
+                "talking",
+                "reminiscing",
+                "eating",
+                "drinking",
+                "gifting",
+                "delivering furniture"
+            ],
+            "objects": [
+                "sofa",
+                "restaurant table",
+                "food",
+                "drinks",
+                "laptop",
+                "small room"
+            ],
+            "characters": [
+                "male guest (Joonbin)",
+                "Uzbek worker"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "Russia",
+            "restaurant",
+            "small apartment"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "kindness",
+            "travel story",
+            "generosity",
+            "friendship",
+            "gift",
+            "sofa",
+            "heartwarming story",
+            "Uzbekistan"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.97,
+        "description": "The male guest elaborates on his friendship with the Uzbek man in Russia. Despite living in poverty, the man generously treated the guest. To show his gratitude, the guest bought him a new sofa. Video clips show them sharing a meal and the sofa being delivered to the man's home, who emotionally tells the guest, \"When you see this, remember me.\""
+    },
+    {
+        "scene_id": "scene_0013",
+        "start_time": "00:10:04",
+        "end_time": "00:11:30",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "somber",
+                "serious",
+                "reflective"
+            ],
+            "themes": [
+                "hardship",
+                "family",
+                "poverty",
+                "resilience"
+            ],
+            "actions": [
+                "talking",
+                "sharing a story",
+                "interviewing"
+            ],
+            "objects": [
+                "chairs",
+                "table",
+                "passport",
+                "globe",
+                "miniature figures"
+            ],
+            "characters": [
+                "interviewee",
+                "interviewers"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "living room",
+            "interview set",
+            "shantytown"
+        ],
+        "genre": "Talk Show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "interview",
+            "family story",
+            "financial difficulty",
+            "hardship",
+            "past memories"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A group of four people, three men and one woman, are sitting in a well-lit living room, having a conversation. The woman in the blue striped sweater is speaking, sharing a story about her family's financial hardship during her high school years. She recounts how they had to move into a single-room house in a shantytown. Later, a photo of a run-down building is shown. The atmosphere is serious and somewhat somber."
+    },
+    {
+        "scene_id": "scene_0014",
+        "start_time": "00:11:30",
+        "end_time": "00:13:36",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "determined",
+                "hopeful",
+                "reflective"
+            ],
+            "themes": [
+                "hard work",
+                "saving money",
+                "perseverance",
+                "dream"
+            ],
+            "actions": [
+                "talking",
+                "interviewing",
+                "discussing",
+                "working part-time"
+            ],
+            "objects": [
+                "chairs",
+                "table",
+                "shoes"
+            ],
+            "characters": [
+                "interviewee",
+                "interviewers"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "living room",
+            "interview set",
+            "department store"
+        ],
+        "genre": "Talk Show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "part-time job",
+            "saving money",
+            "hard work",
+            "determination",
+            "travel fund"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.93,
+        "description": "The conversation continues in the living room. The woman explains how she took a leave of absence from college and worked part-time at a shoe store in a department store for about six months to save money. She talks about how she became good at guessing customers' shoe sizes, which built trust. She also mentions living frugally, packing her own rice balls for meals to save money. The mood shifts from somber to one of determination and hard work."
+    },
+    {
+        "scene_id": "scene_0015",
+        "start_time": "00:13:36",
+        "end_time": "00:14:44",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "sadness",
+                "pain",
+                "vulnerability",
+                "anger"
+            ],
+            "themes": [
+                "bullying",
+                "trauma",
+                "school violence",
+                "hardship"
+            ],
+            "actions": [
+                "crying",
+                "talking",
+                "sharing a story",
+                "comforting"
+            ],
+            "objects": [
+                "chairs",
+                "table",
+                "tissue",
+                "photograph"
+            ],
+            "characters": [
+                "interviewee",
+                "interviewers"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "living room",
+            "interview set"
+        ],
+        "genre": "Talk Show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "bullying",
+            "school",
+            "trauma",
+            "emotional story",
+            "crying",
+            "interview"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "The focus shifts to the man in the sweater vest. He begins to share his own story, recounting a difficult past involving bullying throughout his school years. He explains that he was small for his age and was often targeted. He mentions being made to run errands, having his belongings taken, and being physically and emotionally tormented, leading him to drop out of high school. The scene becomes very emotional as he starts to cry while recalling these painful memories. The interviewer comforts him. A childhood photo of him is shown."
+    },
+    {
+        "scene_id": "scene_0016",
+        "start_time": "00:14:44",
+        "end_time": "00:15:18",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "sadness",
+                "distress",
+                "vulnerability"
+            ],
+            "themes": [
+                "past trauma",
+                "family conflict",
+                "hardship",
+                "school life"
+            ],
+            "actions": [
+                "talking",
+                "recounting",
+                "getting emotional"
+            ],
+            "objects": [
+                "microphone",
+                "chair",
+                "tissue"
+            ],
+            "characters": [
+                "male guest",
+                "hosts"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "TV studio"
+        ],
+        "genre": "Talk Show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "emotional story",
+            "school dropout",
+            "family opposition",
+            "running away",
+            "past hardship"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A young man emotionally recounts a difficult period in his past, involving dropping out of high school. He describes his parents' initial opposition and his decision to run away from home because they wouldn't let him quit school. He is visibly distressed while sharing the story."
+    },
+    {
+        "scene_id": "scene_0017",
+        "start_time": "00:15:18",
+        "end_time": "00:16:15",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "sadness",
+                "despair",
+                "relief",
+                "empathy"
+            ],
+            "themes": [
+                "confession",
+                "bullying",
+                "family support",
+                "trauma"
+            ],
+            "actions": [
+                "talking",
+                "crying",
+                "confessing",
+                "comforting"
+            ],
+            "objects": [
+                "tissue",
+                "microphone",
+                "chair"
+            ],
+            "characters": [
+                "male guest",
+                "hosts",
+                "mother (in story)"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "TV studio"
+        ],
+        "genre": "Talk Show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "running away",
+            "homelessness",
+            "bullying",
+            "confession",
+            "parental support",
+            "emotional breakdown"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.98,
+        "description": "The guest continues his story, describing his experience after running away to Geoje Island. He recounts calling his parents, their silent journey home, and the emotional aftermath. He breaks down in tears as he recalls finally confessing to his mother about being bullied, and her immediate decision to let him drop out of school. A host comforts him as he cries."
+    },
+    {
+        "scene_id": "scene_0018",
+        "start_time": "00:16:15",
+        "end_time": "00:17:34",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "sadness",
+                "empathy",
+                "encouragement"
+            ],
+            "themes": [
+                "victim blaming",
+                "school violence",
+                "overcoming shame",
+                "healing"
+            ],
+            "actions": [
+                "crying",
+                "talking",
+                "comforting",
+                "encouraging"
+            ],
+            "objects": [
+                "tissue",
+                "microphone",
+                "chair"
+            ],
+            "characters": [
+                "male guest",
+                "hosts"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "TV studio"
+        ],
+        "genre": "Talk Show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "emotional healing",
+            "school bullying",
+            "victim support",
+            "shame",
+            "empathy",
+            "public service announcement"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "The guest continues to be emotional, explaining his mother's apologetic reaction. He discusses the societal issue of victim-blaming in school violence cases in Korea and encourages other victims to understand it's not their fault. The host supports his message, emphasizing that perpetrators are the ones who should feel guilt."
+    },
+    {
+        "scene_id": "scene_0019",
+        "start_time": "00:17:34",
+        "end_time": "00:18:36",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "determination",
+                "hope",
+                "ambition"
+            ],
+            "themes": [
+                "new beginning",
+                "overcoming adversity",
+                "self-improvement",
+                "motivation"
+            ],
+            "actions": [
+                "talking",
+                "explaining",
+                "gesturing"
+            ],
+            "objects": [
+                "microphone",
+                "chair",
+                "table"
+            ],
+            "characters": [
+                "male guest",
+                "hosts"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "TV studio"
+        ],
+        "genre": "Talk Show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "school violence helpline",
+            "motivation",
+            "life goals",
+            "studying abroad",
+            "learning languages",
+            "second chance"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "start",
+        "confidence_score": 0.94,
+        "description": "After providing a helpline number for school violence, the conversation shifts to the guest's life in his 20s. He explains how his lost teenage years motivated him to live his 20s to the fullest, without regrets. He describes his desire to achieve goals, with studying abroad and learning a foreign language being his main ambition, seeing it as an equal opportunity to succeed through hard work."
+    }
+]

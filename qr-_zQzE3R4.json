@@ -1,0 +1,830 @@
+[
+    {
+        "scene_id": "scene_0000",
+        "start_time": "00:00:00",
+        "end_time": "00:02:13",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tense",
+                "serious",
+                "confrontational"
+            ],
+            "themes": [
+                "justice",
+                "bullying",
+                "legal drama",
+                "deception"
+            ],
+            "actions": [
+                "speaking",
+                "presenting evidence",
+                "questioning",
+                "listening",
+                "reading",
+                "arguing"
+            ],
+            "objects": [
+                "courtroom furniture",
+                "legal documents",
+                "laptop",
+                "projector screen",
+                "microphone",
+                "school uniform",
+                "lawyer's robe"
+            ],
+            "characters": [
+                "prosecutor",
+                "defense lawyer",
+                "defendant",
+                "witness",
+                "judge",
+                "spectator"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "courtroom"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "courtroom",
+            "trial",
+            "lawyer",
+            "prosecutor",
+            "judge",
+            "bullying",
+            "witness",
+            "testimony",
+            "evidence"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "In a tense courtroom scene, a prosecutor presents evidence of bullying by reading abusive text messages. The defense lawyer attempts to trivialize the messages, leading to a heated exchange. A witness is questioned about the incident, but the defense lawyer cleverly finds a loophole in his testimony, creating suspense."
+    },
+    {
+        "scene_id": "scene_0001",
+        "start_time": "00:02:13",
+        "end_time": "00:03:07",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "surprise",
+                "relief",
+                "smugness",
+                "hopeful"
+            ],
+            "themes": [
+                "legal strategy",
+                "turning point",
+                "justice"
+            ],
+            "actions": [
+                "requesting",
+                "announcing",
+                "whispering",
+                "smiling",
+                "agreeing"
+            ],
+            "objects": [
+                "courtroom furniture",
+                "legal documents",
+                "pencil",
+                "lawyer's robe",
+                "school uniform"
+            ],
+            "characters": [
+                "prosecutor",
+                "defense lawyer",
+                "defendant",
+                "judge",
+                "spectator"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "courtroom"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "courtroom",
+            "trial",
+            "witness",
+            "recess",
+            "legal drama",
+            "turning point",
+            "strategy"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "The prosecutor makes a surprise move by calling the recently awakened victim to the stand. This shifts the mood, with the defendant and her lawyer showing relief and confidence. The judge grants a recess, leaving the outcome of the trial hanging in the balance."
+    },
+    {
+        "scene_id": "scene_0002",
+        "start_time": "00:03:07",
+        "end_time": "00:04:21",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "surprise",
+                "flirtatious",
+                "humor",
+                "intrigue",
+                "gratitude"
+            ],
+            "themes": [
+                "unexpected connection",
+                "romance",
+                "comedy"
+            ],
+            "actions": [
+                "checking phone",
+                "walking",
+                "talking",
+                "pointing",
+                "touching face",
+                "kissing"
+            ],
+            "objects": [
+                "smartphone",
+                "phone case",
+                "highlighter",
+                "school uniform"
+            ],
+            "characters": [
+                "defense lawyer",
+                "male spectator"
+            ],
+            "weather": [],
+            "brands": [
+                "Samsung"
+            ]
+        },
+        "locations": [
+            "courthouse hallway"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "courthouse",
+            "lawyer",
+            "student",
+            "smartphone",
+            "flirting",
+            "cute moment",
+            "comedy"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.97,
+        "description": "During the recess, the defense lawyer meets the young man from the audience in the hallway. He had sent her a text to alert her to a highlighter mark on her face. A playful and flirtatious interaction occurs between them, adding a lighthearted and romantic subplot to the legal drama. The scene ends with a close-up of a man in prison, hinting at a deeper story."
+    },
+    {
+        "scene_id": "scene_0003",
+        "start_time": "00:04:21",
+        "end_time": "00:05:47",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "shock",
+                "fear",
+                "anger",
+                "suspense",
+                "determination"
+            ],
+            "themes": [
+                "justice",
+                "confrontation",
+                "past trauma",
+                "courtroom drama"
+            ],
+            "actions": [
+                "running",
+                "shouting",
+                "testifying",
+                "watching",
+                "remembering"
+            ],
+            "objects": [
+                "school uniform",
+                "wheelchair",
+                "IV drip",
+                "bandage",
+                "courtroom furniture"
+            ],
+            "characters": [
+                "young man",
+                "young woman",
+                "antagonist",
+                "lawyer",
+                "judge"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "courthouse",
+            "courtroom"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "courtroom",
+            "flashback",
+            "testimony",
+            "justice",
+            "chase"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A young man in a school uniform has a flashback of being threatened as a child by an older man. He then frantically runs through a courthouse. In the present, he watches as an injured young woman testifies from a wheelchair, causing another young woman in the courtroom to have an angry outburst and be restrained."
+    },
+    {
+        "scene_id": "scene_0004",
+        "start_time": "00:05:47",
+        "end_time": "00:06:17",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "scheming",
+                "suspicion",
+                "curiosity"
+            ],
+            "themes": [
+                "conspiracy",
+                "information exchange",
+                "legal drama"
+            ],
+            "actions": [
+                "talking",
+                "writing",
+                "listening"
+            ],
+            "objects": [
+                "prison uniform",
+                "pencil",
+                "notebook",
+                "visitation window"
+            ],
+            "characters": [
+                "prisoner",
+                "lawyer"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "prison visitation room"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "prison",
+            "inmate",
+            "lawyer",
+            "visitation",
+            "information"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.93,
+        "description": "In a prison visitation room, a man in a prison uniform provides information to an older man in a suit who is taking notes. The prisoner seems to be inquiring about a new lawyer who has a connection to his past."
+    },
+    {
+        "scene_id": "scene_0005",
+        "start_time": "00:06:17",
+        "end_time": "00:07:33",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "frustration",
+                "annoyance",
+                "humor",
+                "curiosity"
+            ],
+            "themes": [
+                "office politics",
+                "workplace comedy",
+                "miscommunication"
+            ],
+            "actions": [
+                "working",
+                "writing",
+                "talking",
+                "ignoring"
+            ],
+            "objects": [
+                "office desk",
+                "computer",
+                "post-it note",
+                "pencil",
+                "legal documents",
+                "hearing aid"
+            ],
+            "characters": [
+                "female lawyer",
+                "older male colleague",
+                "younger male colleague"
+            ],
+            "weather": [],
+            "brands": [
+                "miilk"
+            ]
+        },
+        "locations": [
+            "office"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "office",
+            "lawyer",
+            "colleagues",
+            "frustration",
+            "hearing aid"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.96,
+        "description": "In an office, a female lawyer tries to get help from an older male colleague who pretends his hearing aid is dead to avoid her. She resorts to writing him notes, which he also ignores. Another male colleague witnesses this and offers to help her instead."
+    },
+    {
+        "scene_id": "scene_0006",
+        "start_time": "00:07:33",
+        "end_time": "00:09:30",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "curiosity",
+                "suspense"
+            ],
+            "themes": [
+                "investigation",
+                "mystery",
+                "high school"
+            ],
+            "actions": [
+                "talking",
+                "investigating",
+                "searching",
+                "using computer"
+            ],
+            "objects": [
+                "computer",
+                "school uniform",
+                "desk",
+                "chalk outline",
+                "lighter",
+                "backpack"
+            ],
+            "characters": [
+                "male student",
+                "female student",
+                "male lawyer",
+                "female lawyer"
+            ],
+            "weather": [
+                "sunny"
+            ],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "high school",
+            "computer lab"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "flashback",
+            "investigation",
+            "high school",
+            "computer search",
+            "crime scene"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A montage shows a present-day conversation between a male and female lawyer in an office, which transitions into a flashback of them as high school students. The flashback scenes include a cheerful self-introduction, students investigating a chalk outline of a body, finding a lighter, and finally searching for clues on a computer in a lab."
+    },
+    {
+        "scene_id": "scene_0007",
+        "start_time": "00:09:30",
+        "end_time": "00:11:17",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "sadness",
+                "anger",
+                "confrontation"
+            ],
+            "themes": [
+                "bullying",
+                "false accusation",
+                "confrontation"
+            ],
+            "actions": [
+                "arguing",
+                "crying",
+                "accusing",
+                "talking"
+            ],
+            "objects": [
+                "wheelchair",
+                "hospital gown",
+                "iv drip",
+                "park bench",
+                "evidence bag"
+            ],
+            "characters": [
+                "female lawyer",
+                "injured student",
+                "female student",
+                "male student"
+            ],
+            "weather": [
+                "sunny"
+            ],
+            "brands": []
+        },
+        "locations": [
+            "hospital park",
+            "park"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "bullying",
+            "confrontation",
+            "emotional breakdown",
+            "hospital",
+            "wheelchair",
+            "crying"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.98,
+        "description": "In a hospital park, a female lawyer confronts an injured student in a wheelchair, accusing her of lying about her accident. Another female student joins the confrontation, leading to the injured student having an emotional breakdown and tearfully revealing the severe bullying she endured, which shocks her accuser into silence."
+    },
+    {
+        "scene_id": "scene_0008",
+        "start_time": "00:11:17",
+        "end_time": "00:12:13",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "regret",
+                "sadness",
+                "worry",
+                "contemplation"
+            ],
+            "themes": [
+                "guilt",
+                "consequences",
+                "legal drama"
+            ],
+            "actions": [
+                "contemplating",
+                "talking",
+                "walking away"
+            ],
+            "objects": [
+                "subway station",
+                "park bench",
+                "backpack"
+            ],
+            "characters": [
+                "female student",
+                "female lawyer"
+            ],
+            "weather": [
+                "sunny"
+            ],
+            "brands": []
+        },
+        "locations": [
+            "hospital park",
+            "subway station"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "guilt",
+            "regret",
+            "subway station",
+            "legal case",
+            "witness",
+            "aftermath"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.93,
+        "description": "Following the emotional confrontation, the accuser walks away, filled with regret, and is later seen sitting alone at a subway station. Back in the park, her friend tells the lawyer she will testify, but the lawyer is worried about proceeding with the case without the main witness, fearing she might lose."
+    },
+    {
+        "scene_id": "scene_0009",
+        "start_time": "00:12:13",
+        "end_time": "00:13:12",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "sadness",
+                "regret",
+                "guilt"
+            ],
+            "themes": [
+                "apology",
+                "confrontation",
+                "consequences"
+            ],
+            "actions": [
+                "talking",
+                "apologizing",
+                "crying"
+            ],
+            "objects": [
+                "wheelchair",
+                "IV drip",
+                "bandage",
+                "backpack"
+            ],
+            "characters": [
+                "young woman",
+                "injured woman",
+                "female guardian"
+            ],
+            "weather": [
+                "sunny"
+            ],
+            "brands": []
+        },
+        "locations": [
+            "park"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "park",
+            "apology",
+            "wheelchair",
+            "injury",
+            "confrontation"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "In a park, a young woman emotionally apologizes to another woman in a wheelchair who has a bandage on her forehead and is crying. A third woman, acting as a guardian, listens intently before the apologetic woman walks away."
+    },
+    {
+        "scene_id": "scene_0010",
+        "start_time": "00:13:13",
+        "end_time": "00:14:30",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tension",
+                "seriousness",
+                "anxiety",
+                "shock"
+            ],
+            "themes": [
+                "legal drama",
+                "justice",
+                "testimony",
+                "perjury"
+            ],
+            "actions": [
+                "testifying",
+                "questioning",
+                "objecting",
+                "texting"
+            ],
+            "objects": [
+                "microphone",
+                "smartphone",
+                "neck brace",
+                "judge's bench"
+            ],
+            "characters": [
+                "prosecutor",
+                "lawyer",
+                "judge",
+                "witness",
+                "defendant"
+            ],
+            "weather": [],
+            "brands": [
+                "Samsung"
+            ]
+        },
+        "locations": [
+            "courtroom"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "courtroom",
+            "trial",
+            "lawyer",
+            "prosecutor",
+            "witness",
+            "perjury"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.97,
+        "description": "The scene transitions to a tense courtroom where the injured woman from the park is now a witness. A prosecutor questions her and warns her about perjury, leading to an objection from her lawyer. A man in the audience receives a text message on a Samsung phone, which appears to be related to the case."
+    },
+    {
+        "scene_id": "scene_0011",
+        "start_time": "00:14:30",
+        "end_time": "00:20:17",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "suspense",
+                "tension",
+                "urgency",
+                "fear"
+            ],
+            "themes": [
+                "justice",
+                "danger",
+                "revenge",
+                "mystery"
+            ],
+            "actions": [
+                "arguing",
+                "reading",
+                "texting",
+                "calling",
+                "running",
+                "fighting"
+            ],
+            "objects": [
+                "smartphone",
+                "law book",
+                "headphones",
+                "basketball"
+            ],
+            "characters": [
+                "female lawyer",
+                "male protagonist",
+                "judge",
+                "witness",
+                "high school bullies"
+            ],
+            "weather": [],
+            "brands": [
+                "Samsung"
+            ]
+        },
+        "locations": [
+            "courtroom",
+            "office",
+            "city street",
+            "alleyway",
+            "bedroom"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "courtroom drama",
+            "lawyer",
+            "trial",
+            "mystery text",
+            "danger",
+            "fight scene",
+            "cliffhanger"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.98,
+        "description": "The scene starts in a courtroom where a female lawyer uses a legal text to her advantage during a trial. Later, at night, she confronts a young man about mysterious texts she's been receiving. He denies sending them, and through flashbacks, it's revealed a dangerous man from her past is stalking her. Realizing she's in danger, the young man runs to find her but is intercepted by a group of bullies and gets into a fight."
+    },
+    {
+        "scene_id": "scene_0012",
+        "start_time": "00:20:18",
+        "end_time": "00:20:40",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "anxious",
+                "suspense",
+                "worry"
+            ],
+            "themes": [
+                "suspense",
+                "mystery"
+            ],
+            "actions": [
+                "talking on phone",
+                "waiting"
+            ],
+            "objects": [
+                "smartphone",
+                "couch",
+                "lamp",
+                "bookshelf",
+                "slippers"
+            ],
+            "characters": [
+                "young woman"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "apartment",
+            "living room"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "night",
+            "phone call",
+            "suspense",
+            "attic apartment"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.93,
+        "description": "In a dimly lit apartment at night, a young woman in pajamas looks worried while talking on her phone. She seems to be waiting for someone to answer as she paces around the living room and looks out from a loft area."
+    },
+    {
+        "scene_id": "scene_0013",
+        "start_time": "00:20:41",
+        "end_time": "00:21:25",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "suspense",
+                "tension",
+                "fear",
+                "pain"
+            ],
+            "themes": [
+                "violence",
+                "confrontation",
+                "suspense"
+            ],
+            "actions": [
+                "fighting",
+                "stumbling",
+                "walking upstairs",
+                "holding a weapon"
+            ],
+            "objects": [
+                "frying pan",
+                "smartphone",
+                "headphones",
+                "stairs"
+            ],
+            "characters": [
+                "young man",
+                "young woman"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "alley",
+            "stairs",
+            "apartment"
+        ],
+        "genre": "drama",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "fight aftermath",
+            "suspense",
+            "intercut",
+            "danger",
+            "cliffhanger"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.97,
+        "description": "The scene intercuts between a young man, bruised and bloodied, getting up after a fight in an alley, and a worried woman in her apartment. As he stumbles up the stairs towards her place, she grabs a frying pan for protection, sensing his arrival. The scene ends with a tense staredown as they see each other."
+    }
+]

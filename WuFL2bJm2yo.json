@@ -1,0 +1,1295 @@
+[
+    {
+        "scene_id": "scene_0000",
+        "start_time": "00:00:00",
+        "end_time": "00:00:07",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "energetic",
+                "excitement"
+            ],
+            "themes": [
+                "introduction",
+                "finance",
+                "knowledge",
+                "media"
+            ],
+            "actions": [
+                "animation"
+            ],
+            "objects": [
+                "shrimp",
+                "crown",
+                "dollar bill",
+                "books",
+                "laptop",
+                "stock chart",
+                "YouTube logo"
+            ],
+            "characters": [
+                "animated shrimp"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "animated space",
+            "digital space"
+        ],
+        "genre": "animation",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "intro",
+            "animation",
+            "Shuka World",
+            "finance",
+            "YouTube"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "start",
+        "confidence_score": 0.98,
+        "description": "An energetic animated intro for \"Shuka World\". It starts with a crowned shrimp character and transitions to a colorful title sequence featuring the name \"슈카월드\" surrounded by icons like a dollar bill, books, a laptop with a stock chart, and the YouTube logo against a digital, space-like background."
+    },
+    {
+        "scene_id": "scene_0001",
+        "start_time": "00:00:07",
+        "end_time": "00:00:52",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "curiosity",
+                "informative",
+                "humorous"
+            ],
+            "themes": [
+                "live streaming",
+                "internet culture",
+                "slang",
+                "generational gap",
+                "communication"
+            ],
+            "actions": [
+                "talking",
+                "presenting",
+                "drawing"
+            ],
+            "objects": [
+                "presentation slide",
+                "live chat",
+                "glasses",
+                "hat"
+            ],
+            "characters": [
+                "male host"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "streaming studio"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "live stream",
+            "youtuber",
+            "internet slang",
+            "Teto-nam",
+            "Egen-nyeo",
+            "generational gap"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A male host in a live stream setting introduces the topic \"The trendy Teto-nam and Egen-nyeo.\" He discusses the generational gap in knowing these new slang terms, explaining that his younger colleagues knew them while his older friends did not. He humorously draws a question mark and the number \"40\" on his presentation slide to illustrate his point. A live chat is visible on the side of the screen."
+    },
+    {
+        "scene_id": "scene_0002",
+        "start_time": "00:00:52",
+        "end_time": "00:01:30",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "informative"
+            ],
+            "themes": [
+                "personality test",
+                "trends",
+                "Gen Z",
+                "MBTI",
+                "psychology"
+            ],
+            "actions": [
+                "presenting",
+                "explaining"
+            ],
+            "objects": [
+                "presentation slide",
+                "couple photo"
+            ],
+            "characters": [
+                "male host"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "streaming studio"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "Gen Z",
+            "MZ generation",
+            "personality test",
+            "MBTI",
+            "Egen-nam",
+            "Teto-nyeo",
+            "trends"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "The host explains that \"Egen-nam\" and \"Teto-nyeo\" are part of a new personality test trending among Gen Z, similar to the past popularity of the MBTI test. The presentation slide displays text about this trend and features a photo of a fashionable couple."
+    },
+    {
+        "scene_id": "scene_0003",
+        "start_time": "00:01:30",
+        "end_time": "00:02:15",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "informative",
+                "educational"
+            ],
+            "themes": [
+                "biology",
+                "hormones",
+                "etymology",
+                "personality"
+            ],
+            "actions": [
+                "explaining",
+                "presenting"
+            ],
+            "objects": [
+                "presentation slide",
+                "chemical structure diagram"
+            ],
+            "characters": [
+                "male host"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "streaming studio"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "estrogen",
+            "testosterone",
+            "hormones",
+            "etymology",
+            "slang origin",
+            "Egen",
+            "Teto"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.97,
+        "description": "The host explains the origin of the slang terms. A presentation slide shows the chemical structures of Estrogen and Testosterone, revealing that \"Egen\" is derived from Estrogen (female hormone) and \"Teto\" from Testosterone (male hormone). He clarifies that this personality test categorizes people based on these hormonal traits."
+    },
+    {
+        "scene_id": "scene_0004",
+        "start_time": "00:02:15",
+        "end_time": "00:03:08",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "informative",
+                "entertaining"
+            ],
+            "themes": [
+                "personality types",
+                "stereotypes",
+                "celebrity examples",
+                "masculinity",
+                "femininity"
+            ],
+            "actions": [
+                "explaining",
+                "comparing"
+            ],
+            "objects": [
+                "presentation slide",
+                "celebrity photos"
+            ],
+            "characters": [
+                "male host",
+                "Cha Eun-woo (photo)",
+                "Ok Taec-yeon (photo)",
+                "Han Ga-in (photo)"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "streaming studio"
+        ],
+        "genre": "entertainment",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "Egen-nam",
+            "Teto-nam",
+            "personality types",
+            "Cha Eun-woo",
+            "Ok Taec-yeon",
+            "Han Ga-in",
+            "stereotypes"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "The host provides examples of the personality types. He describes \"Egen-nam\" as affectionate and sensitive, using a photo of Cha Eun-woo. He then describes \"Teto-nam\" as tough, assertive, and loyal, using a photo of Ok Taec-yeon. Finally, he introduces the female counterparts, showing a picture of Han Ga-in as an example of a \"Teto-nyeo\"."
+    },
+    {
+        "scene_id": "scene_0005",
+        "start_time": "00:03:08",
+        "end_time": "00:20:16",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "humorous",
+                "neutral"
+            ],
+            "themes": [
+                "social trends",
+                "cultural analysis",
+                "masculinity",
+                "dating"
+            ],
+            "actions": [
+                "talking",
+                "lecturing",
+                "explaining"
+            ],
+            "objects": [
+                "glasses",
+                "hat",
+                "computer monitor",
+                "text on screen",
+                "live chat"
+            ],
+            "characters": [
+                "streamer",
+                "lecturer"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "home office"
+        ],
+        "genre": "infotainment",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "testosterone",
+            "estrogen",
+            "social trends",
+            "personality",
+            "dating",
+            "masculinity",
+            "lecture"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A male speaker in a studio setting, wearing a hat and glasses, gives a humorous lecture about social trends related to personality types and masculinity, using on-screen text and images. A live chat from his audience is visible on the side."
+    },
+    {
+        "scene_id": "scene_0006",
+        "start_time": "00:20:16",
+        "end_time": "00:20:52",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "humor",
+                "informative"
+            ],
+            "themes": [
+                "health",
+                "aging",
+                "male vitality"
+            ],
+            "actions": [
+                "lecturing",
+                "explaining",
+                "gesturing"
+            ],
+            "objects": [
+                "presentation slide",
+                "glasses",
+                "hat"
+            ],
+            "characters": [
+                "male speaker"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "streaming setup"
+        ],
+        "genre": "educational content",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "testosterone",
+            "hormone therapy",
+            "male health",
+            "vitality",
+            "libido",
+            "muscle growth"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A male speaker in a studio setting is presenting information about the effects of male hormone therapy. The slide displays statistics on increased vitality, improved libido, and muscle growth. The speaker humorously comments on the data, particularly regarding the needs of different age groups."
+    },
+    {
+        "scene_id": "scene_0007",
+        "start_time": "00:20:52",
+        "end_time": "00:21:20",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "informative"
+            ],
+            "themes": [
+                "fitness",
+                "bodybuilding",
+                "health",
+                "performance enhancement"
+            ],
+            "actions": [
+                "lecturing",
+                "explaining"
+            ],
+            "objects": [
+                "presentation slide",
+                "dumbbell",
+                "glasses",
+                "hat"
+            ],
+            "characters": [
+                "male speaker",
+                "man working out"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "streaming setup"
+        ],
+        "genre": "educational content",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "TRT",
+            "testosterone",
+            "bodybuilding",
+            "muscle mass",
+            "fat loss",
+            "fitness",
+            "gym"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "The speaker explains how Testosterone Replacement Therapy (TRT) is used for bodybuilding purposes. The presentation slide features a man lifting a dumbbell and text stating that TRT increases muscle mass and reduces fat, making it popular among gym-goers."
+    },
+    {
+        "scene_id": "scene_0008",
+        "start_time": "00:21:20",
+        "end_time": "00:21:44",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "informative",
+                "cautionary"
+            ],
+            "themes": [
+                "sports medicine",
+                "performance enhancement",
+                "steroids",
+                "health risks"
+            ],
+            "actions": [
+                "lecturing",
+                "explaining",
+                "warning"
+            ],
+            "objects": [
+                "presentation slide",
+                "glasses",
+                "hat"
+            ],
+            "characters": [
+                "male speaker",
+                "bodybuilder"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "streaming setup"
+        ],
+        "genre": "educational content",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "anabolic steroids",
+            "testosterone",
+            "bodybuilding",
+            "doping",
+            "health risks",
+            "pro sports"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.97,
+        "description": "The speaker draws a connection between testosterone therapy and anabolic steroids. A slide showing a professional bodybuilder explains that anabolic steroids are chemically similar to testosterone, just in much larger, and often abused, doses."
+    },
+    {
+        "scene_id": "scene_0009",
+        "start_time": "00:21:44",
+        "end_time": "00:22:03",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "cautionary",
+                "informative"
+            ],
+            "themes": [
+                "sports ethics",
+                "doping",
+                "regulation",
+                "health"
+            ],
+            "actions": [
+                "lecturing",
+                "warning",
+                "gesturing"
+            ],
+            "objects": [
+                "presentation slide",
+                "glasses",
+                "hat"
+            ],
+            "characters": [
+                "male speaker",
+                "bodybuilder"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "streaming setup"
+        ],
+        "genre": "educational content",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "pro sports",
+            "doping",
+            "banned substances",
+            "testosterone",
+            "steroids",
+            "regulation"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "The speaker explains why testosterone is a banned substance in professional sports. He emphasizes that its performance-enhancing effects have led to its prohibition in most sports and advises the audience to seek medical advice before use."
+    },
+    {
+        "scene_id": "scene_0010",
+        "start_time": "00:22:03",
+        "end_time": "00:22:37",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "analytical",
+                "thought-provoking"
+            ],
+            "themes": [
+                "sociology",
+                "masculinity",
+                "wealth",
+                "social status",
+                "modern culture"
+            ],
+            "actions": [
+                "lecturing",
+                "explaining",
+                "posing a question"
+            ],
+            "objects": [
+                "presentation slide",
+                "glasses",
+                "hat"
+            ],
+            "characters": [
+                "male speaker",
+                "Jeff Bezos",
+                "Elon Musk",
+                "Mark Zuckerberg"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "streaming setup"
+        ],
+        "genre": "educational content",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "masculinity",
+            "social status",
+            "wealth",
+            "economic success",
+            "physical appeal",
+            "modern society"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.98,
+        "description": "The speaker shifts to a sociological discussion about modern masculinity. He questions the focus on physical appeal and proposes, using a slide with famous billionaires, that economic success has become a primary marker of masculinity in today's society."
+    },
+    {
+        "scene_id": "scene_0011",
+        "start_time": "00:22:37",
+        "end_time": "00:23:10",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "neutral",
+                "informative"
+            ],
+            "themes": [
+                "family",
+                "success",
+                "masculinity"
+            ],
+            "actions": [
+                "presenting",
+                "talking",
+                "explaining"
+            ],
+            "objects": [
+                "presentation slide",
+                "family tree diagram",
+                "text"
+            ],
+            "characters": [
+                "male presenter",
+                "Elon Musk"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "virtual presentation",
+            "home office"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "Elon Musk",
+            "family",
+            "children",
+            "presentation",
+            "masculinity"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "A man is presenting on a video call, discussing Elon Musk's family. A slide is shown with a diagram of Elon Musk's family tree, mentioning his wives and children. The presenter points out that Musk has 14 children with four different women and mentions the possibility of more unofficial partners and children."
+    },
+    {
+        "scene_id": "scene_0012",
+        "start_time": "00:23:10",
+        "end_time": "00:23:48",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "analytical",
+                "concerned"
+            ],
+            "themes": [
+                "economics",
+                "social trends",
+                "masculinity",
+                "wealth gap"
+            ],
+            "actions": [
+                "presenting",
+                "explaining",
+                "gesturing"
+            ],
+            "objects": [
+                "presentation slide",
+                "graph",
+                "text"
+            ],
+            "characters": [
+                "male presenter"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "virtual presentation",
+            "home office"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "economics",
+            "housing prices",
+            "income",
+            "young men",
+            "physical attraction"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "The presenter continues his lecture, showing a slide with a graph comparing median house prices and median income over time. He explains that it's becoming harder for young men to achieve economic success like previous generations, which leads them to focus on physical attractiveness instead."
+    },
+    {
+        "scene_id": "scene_0013",
+        "start_time": "00:23:48",
+        "end_time": "00:24:35",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "humorous",
+                "analytical"
+            ],
+            "themes": [
+                "physical fitness",
+                "masculinity",
+                "social pressure",
+                "attraction"
+            ],
+            "actions": [
+                "presenting",
+                "talking",
+                "flexing muscles"
+            ],
+            "objects": [
+                "presentation slide",
+                "photo of a man"
+            ],
+            "characters": [
+                "male presenter"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "virtual presentation",
+            "home office"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "physical attraction",
+            "bodybuilding",
+            "masculinity",
+            "social media",
+            "economic success"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.94,
+        "description": "The presenter displays a slide with a photo of a muscular man. He discusses the idea that as economic success becomes harder to attain, young men are increasingly turning to physical attraction as a way to appeal to others. He flexes his arms humorously while making his point and mentions the influence of social media."
+    },
+    {
+        "scene_id": "scene_0014",
+        "start_time": "00:24:35",
+        "end_time": "00:25:10",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "informative",
+                "concerned"
+            ],
+            "themes": [
+                "health",
+                "medical treatment",
+                "hormones",
+                "masculinity"
+            ],
+            "actions": [
+                "presenting",
+                "explaining"
+            ],
+            "objects": [
+                "presentation slide",
+                "syringe",
+                "photo of injection"
+            ],
+            "characters": [
+                "male presenter"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "virtual presentation",
+            "home office"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "hormone therapy",
+            "testosterone",
+            "medical costs",
+            "masculinity",
+            "health"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.97,
+        "description": "The presenter shows a slide with a person injecting themselves, likely with hormones. The text on the slide indicates that the therapy costs around $40 a month. He explains that this treatment is relatively affordable in the US, making it an accessible and tempting option for those seeking to enhance their masculinity. He also notes that many US hospitals actively promote this treatment."
+    },
+    {
+        "scene_id": "scene_0015",
+        "start_time": "00:25:10",
+        "end_time": "00:25:53",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "motivational",
+                "informative",
+                "realistic"
+            ],
+            "themes": [
+                "health",
+                "fitness",
+                "lifestyle",
+                "obesity",
+                "self-improvement"
+            ],
+            "actions": [
+                "presenting",
+                "explaining",
+                "comparing"
+            ],
+            "objects": [
+                "presentation slide",
+                "silhouette",
+                "running person",
+                "overweight person"
+            ],
+            "characters": [
+                "male presenter"
+            ],
+            "weather": [
+                "sunny"
+            ],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "virtual presentation",
+            "home office"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "health",
+            "exercise",
+            "diet",
+            "sleep",
+            "testosterone",
+            "obesity",
+            "weight loss"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.98,
+        "description": "The presenter contrasts medical intervention with natural methods. He shows a slide with a silhouette of a man running at sunset and an image of an overweight person. He states that the best way to naturally increase testosterone is through a healthy lifestyle: exercise, good diet, and enough sleep. He then points out the difficulty of maintaining such a lifestyle, using the image of the overweight person as a visual aid. He concludes by showing that just losing 8kg can increase testosterone by 15%."
+    },
+    {
+        "scene_id": "scene_0016",
+        "start_time": "00:25:53",
+        "end_time": "00:26:24",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "contemplative",
+                "humorous"
+            ],
+            "themes": [
+                "temptation",
+                "health choices",
+                "shortcuts vs. hard work"
+            ],
+            "actions": [
+                "presenting",
+                "explaining",
+                "comparing"
+            ],
+            "objects": [
+                "presentation slide",
+                "syringe",
+                "runner silhouette"
+            ],
+            "characters": [
+                "male speaker"
+            ],
+            "weather": [],
+            "brands": [
+                "Youtube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "virtual background (beach)"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "testosterone",
+            "health",
+            "exercise",
+            "injection",
+            "temptation",
+            "weight loss"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.95,
+        "description": "A male speaker in a studio setting compares the difficulty of running for exercise versus the ease of getting an injection. A presentation slide visually represents this choice with an image of a runner versus a hand holding a syringe."
+    },
+    {
+        "scene_id": "scene_0017",
+        "start_time": "00:26:24",
+        "end_time": "00:27:12",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "serious",
+                "cautionary"
+            ],
+            "themes": [
+                "medical risk",
+                "unproven treatments",
+                "health warning"
+            ],
+            "actions": [
+                "presenting",
+                "warning",
+                "quoting"
+            ],
+            "objects": [
+                "presentation slide",
+                "text"
+            ],
+            "characters": [
+                "male speaker"
+            ],
+            "weather": [],
+            "brands": [
+                "Youtube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "virtual background (beach)"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "TRT",
+            "testosterone therapy",
+            "medical research",
+            "side effects",
+            "young men",
+            "health warning"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "The speaker explains the risks and lack of data regarding Testosterone Replacement Therapy (TRT) for men under 35. He uses a presentation slide with text to emphasize that the field is like the \"Wild West\" and that buyers should be cautious."
+    },
+    {
+        "scene_id": "scene_0018",
+        "start_time": "00:27:12",
+        "end_time": "00:27:54",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "serious",
+                "cautionary"
+            ],
+            "themes": [
+                "health risk",
+                "side effects",
+                "medical information"
+            ],
+            "actions": [
+                "explaining",
+                "warning",
+                "presenting"
+            ],
+            "objects": [
+                "presentation slide",
+                "text"
+            ],
+            "characters": [
+                "male speaker"
+            ],
+            "weather": [],
+            "brands": [
+                "Youtube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "virtual background (beach)"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "testosterone",
+            "side effects",
+            "cardiac hypertrophy",
+            "heart condition",
+            "health risk",
+            "bodybuilding"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.97,
+        "description": "The speaker discusses a major side effect of high testosterone supplementation: cardiac hypertrophy. He explains that this can lead to dangerous heart conditions, using a text-based slide for information."
+    },
+    {
+        "scene_id": "scene_0019",
+        "start_time": "00:27:54",
+        "end_time": "00:28:16",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "concerned",
+                "humorous",
+                "cautionary"
+            ],
+            "themes": [
+                "side effects",
+                "vanity",
+                "health risk",
+                "hair loss"
+            ],
+            "actions": [
+                "explaining",
+                "warning",
+                "presenting"
+            ],
+            "objects": [
+                "presentation slide",
+                "image of balding head"
+            ],
+            "characters": [
+                "male speaker"
+            ],
+            "weather": [],
+            "brands": [
+                "Youtube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "virtual background (beach)"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "hair loss",
+            "alopecia",
+            "testosterone",
+            "side effects",
+            "male-pattern baldness"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.98,
+        "description": "The speaker presents another potential side effect of testosterone therapy: accelerated hair loss. A slide shows a picture of a balding man while the speaker explains the connection."
+    },
+    {
+        "scene_id": "scene_0020",
+        "start_time": "00:28:16",
+        "end_time": "00:28:53",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "serious",
+                "grave",
+                "cautionary"
+            ],
+            "themes": [
+                "infertility",
+                "side effects",
+                "unintended consequences",
+                "health warning"
+            ],
+            "actions": [
+                "explaining",
+                "warning",
+                "presenting"
+            ],
+            "objects": [
+                "presentation slide",
+                "watermelon",
+                "text"
+            ],
+            "characters": [
+                "male speaker"
+            ],
+            "weather": [],
+            "brands": [
+                "Youtube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "virtual background (beach)"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "infertility",
+            "sperm production",
+            "testosterone",
+            "side effects",
+            "health risk",
+            "family planning"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.98,
+        "description": "The speaker covers the most severe side effect of testosterone therapy: infertility. He explains that it decreases sperm production, a fact many young users are unaware of. A slide with a sliced watermelon and informative text supports his point."
+    },
+    {
+        "scene_id": "scene_0021",
+        "start_time": "00:28:53",
+        "end_time": "00:29:41",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "serious",
+                "informative"
+            ],
+            "themes": [
+                "health",
+                "medical information",
+                "warning"
+            ],
+            "actions": [
+                "presenting",
+                "explaining",
+                "gesturing"
+            ],
+            "objects": [
+                "presentation slide",
+                "glasses"
+            ],
+            "characters": [
+                "male speaker"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "online stream"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "testosterone",
+            "TRT",
+            "infertility",
+            "health education",
+            "medical risks"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A male speaker is giving a presentation about Testosterone Replacement Therapy (TRT). He is explaining the risks and side effects, specifically how it can lead to infertility by suppressing the body's natural testosterone production. The slide behind him provides text in both Korean and English explaining this mechanism. The speaker is gesturing with his hands to emphasize his points."
+    },
+    {
+        "scene_id": "scene_0022",
+        "start_time": "00:29:41",
+        "end_time": "00:30:25",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "cautionary",
+                "serious"
+            ],
+            "themes": [
+                "medical side effects",
+                "legal issues",
+                "health warning"
+            ],
+            "actions": [
+                "lecturing",
+                "pointing to diagram",
+                "reading slide"
+            ],
+            "objects": [
+                "anatomical diagram",
+                "presentation slide",
+                "text"
+            ],
+            "characters": [
+                "male speaker"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "online stream"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "hormone production",
+            "infertility",
+            "lawsuit",
+            "testosterone",
+            "side effects",
+            "health"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "The speaker continues his presentation, showing a diagram of the male reproductive system and brain, illustrating how external hormones cause the body's own production to shut down ('태업' - strike/shutdown). He explains that the system can enter a permanent state of inactivity, leading to irreversible infertility. He then transitions to a slide mentioning that thousands of men in the US have filed lawsuits against testosterone product manufacturers over the past decade."
+    },
+    {
+        "scene_id": "scene_0023",
+        "start_time": "00:30:25",
+        "end_time": "00:31:42",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "analytical",
+                "cautionary"
+            ],
+            "themes": [
+                "analogy",
+                "cultural reference",
+                "health",
+                "masculinity"
+            ],
+            "actions": [
+                "explaining metaphor",
+                "presenting",
+                "gesturing"
+            ],
+            "objects": [
+                "movie poster",
+                "presentation slide",
+                "glasses"
+            ],
+            "characters": [
+                "male speaker"
+            ],
+            "weather": [],
+            "brands": [
+                "YouTube"
+            ]
+        },
+        "locations": [
+            "studio",
+            "online stream"
+        ],
+        "genre": "educational",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "Swordsman II",
+            "Dongfang Bubai",
+            "metaphor",
+            "analogy",
+            "testosterone",
+            "health",
+            "movie reference"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.93,
+        "description": "The speaker provides a cultural analogy to illustrate the concept of losing masculinity in the pursuit of it. He shows a poster for the classic Hong Kong movie 'Swordsman II' ('동방불패'), explaining that the main character, in his quest for ultimate martial arts power, undergoes a transformation that makes him female. He uses this as a metaphor for the risks of TRT. He then moves to a final slide with a picture of a thoughtful-looking man, stating that humanity has long been interested in enhancing virility, but the solution remains elusive."
+    }
+]

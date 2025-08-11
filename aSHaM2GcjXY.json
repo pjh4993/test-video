@@ -1,0 +1,737 @@
+[
+    {
+        "scene_id": "scene_0000",
+        "start_time": "00:00:00",
+        "end_time": "00:00:26",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "anticipation",
+                "satisfaction"
+            ],
+            "themes": [
+                "food",
+                "summer",
+                "Korean culture"
+            ],
+            "actions": [
+                "talking",
+                "discussing",
+                "showing food"
+            ],
+            "objects": [
+                "Naengmyeon (cold noodles)",
+                "bowl",
+                "chopsticks",
+                "studio table"
+            ],
+            "characters": [
+                "male hosts"
+            ],
+            "weather": [
+                "sunny"
+            ],
+            "brands": []
+        },
+        "locations": [
+            "studio"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "Korean food",
+            "summer food",
+            "Naengmyeon",
+            "cold noodles",
+            "talk show"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "The scene opens with a title card and shows a hot, sunny day. Three male hosts in a studio discuss their love for Naengmyeon (Korean cold noodles) as the perfect summer dish. Close-up shots of delicious-looking bowls of Naengmyeon are shown."
+    },
+    {
+        "scene_id": "scene_0001",
+        "start_time": "00:00:26",
+        "end_time": "00:01:21",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "curiosity",
+                "surprise",
+                "interest"
+            ],
+            "themes": [
+                "food hack",
+                "convenience",
+                "cooking recipe"
+            ],
+            "actions": [
+                "explaining",
+                "showing product",
+                "eating",
+                "pouring"
+            ],
+            "objects": [
+                "cup noodles",
+                "packaged broth",
+                "convenience store shelf",
+                "glass"
+            ],
+            "characters": [
+                "male hosts",
+                "woman eating noodles"
+            ],
+            "weather": [],
+            "brands": [
+                "Cup Noodle"
+            ]
+        },
+        "locations": [
+            "studio",
+            "convenience store"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "convenience store recipe",
+            "food hack",
+            "instant noodles",
+            "Naengmyeon broth",
+            "easy cooking"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "A host presents a quick and easy recipe for making Naengmyeon using products from a convenience store. He shows instant cup noodles and a special packaged Pyeongyang Naengmyeon broth. The other hosts express surprise that the broth is sold separately. A product image shows the broth being poured into a glass with ice."
+    },
+    {
+        "scene_id": "scene_0002",
+        "start_time": "00:01:21",
+        "end_time": "00:02:03",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "impressed",
+                "enthusiasm"
+            ],
+            "themes": [
+                "convenience",
+                "product recommendation",
+                "food trend"
+            ],
+            "actions": [
+                "showing product",
+                "discussing",
+                "shopping"
+            ],
+            "objects": [
+                "packaged broth",
+                "hard-boiled eggs",
+                "convenience store aisle",
+                "shopping basket"
+            ],
+            "characters": [
+                "male hosts"
+            ],
+            "weather": [],
+            "brands": [
+                "Pyeongyang Naengmyeon"
+            ]
+        },
+        "locations": [
+            "studio",
+            "convenience store"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "Pyeongyang Naengmyeon",
+            "convenience store food",
+            "sold-out item",
+            "food trend",
+            "easy recipe"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.97,
+        "description": "The focus is on the popular 'Pyeongyang Naengmyeon Broth' pouch, which is praised for its authentic taste and is shown to be a sold-out item at convenience stores. The hosts discuss how easy it is to buy the broth and other toppings like hard-boiled eggs from a convenience store to make the dish at home."
+    },
+    {
+        "scene_id": "scene_0003",
+        "start_time": "00:02:03",
+        "end_time": "00:02:44",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "satisfaction",
+                "joy",
+                "appreciation"
+            ],
+            "themes": [
+                "DIY",
+                "food hack",
+                "recipe",
+                "convenience"
+            ],
+            "actions": [
+                "preparing food",
+                "pouring water",
+                "pouring broth",
+                "adding topping",
+                "eating"
+            ],
+            "objects": [
+                "cup noodles",
+                "hot water dispenser",
+                "packaged broth",
+                "hard-boiled egg",
+                "chopsticks"
+            ],
+            "characters": [
+                "person preparing food",
+                "woman eating"
+            ],
+            "weather": [],
+            "brands": [
+                "Cup Noodle",
+                "Pyeongyang Naengmyeon"
+            ]
+        },
+        "locations": [
+            "convenience store",
+            "home"
+        ],
+        "genre": "how-to",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "recipe",
+            "cup noodles hack",
+            "instant Naengmyeon",
+            "late-night snack",
+            "easy meal"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.98,
+        "description": "A step-by-step demonstration shows how to make 'Pyeongyang Cup Naengmyeon'. Hot water is added to instant cup noodles and then drained. The cold Pyeongyang Naengmyeon broth is poured in, and a hard-boiled egg is added. The scene concludes with people enjoying the dish and praising its convenience and taste."
+    },
+    {
+        "scene_id": "scene_0004",
+        "start_time": "00:02:44",
+        "end_time": "00:03:41",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "craving",
+                "anticipation",
+                "curiosity"
+            ],
+            "themes": [
+                "snacking",
+                "finger food",
+                "food hack",
+                "convenience"
+            ],
+            "actions": [
+                "introducing",
+                "watching phone",
+                "drinking beer",
+                "shopping",
+                "showing food"
+            ],
+            "objects": [
+                "bed",
+                "phone",
+                "beer can",
+                "bacon",
+                "potato sticks",
+                "plate"
+            ],
+            "characters": [
+                "male host",
+                "person in bed",
+                "woman with beer"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "studio",
+            "bedroom",
+            "convenience store"
+        ],
+        "genre": "talk show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "finger food",
+            "snack recipe",
+            "bacon recipe",
+            "beer snack",
+            "convenience store hack"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.97,
+        "description": "A new topic, 'Instant Finger Food,' is introduced. The scene shows relatable situations like needing a late-night snack while watching a phone or a side dish for beer. The host presents 'Bacon-Wrapped Sticks' and reveals the simple recipe requires only bacon and potato stick snacks, both available at convenience stores."
+    },
+    {
+        "scene_id": "scene_0005",
+        "start_time": "00:03:41",
+        "end_time": "00:04:45",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "curiosity",
+                "anticipation",
+                "satisfaction"
+            ],
+            "themes": [
+                "cooking",
+                "food hack",
+                "simple recipe"
+            ],
+            "actions": [
+                "talking",
+                "cooking",
+                "frying",
+                "eating"
+            ],
+            "objects": [
+                "bacon",
+                "stick crackers",
+                "frying pan",
+                "plate",
+                "mustard",
+                "beer cans"
+            ],
+            "characters": [
+                "male hosts",
+                "female guest"
+            ],
+            "weather": [],
+            "brands": [
+                "Heineken"
+            ]
+        },
+        "locations": [
+            "studio",
+            "kitchen"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "cooking show",
+            "easy recipe",
+            "bacon rolls",
+            "snack",
+            "finger food",
+            "Korean TV"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "The scene is from a Korean variety show, 'Freehan 19'. It shows a cooking segment where a simple recipe using bacon and stick crackers is introduced. The hosts are shown reacting to the simplicity and potential taste of the dish. The steps involve wrapping the crackers with bacon and frying them. The final dish looks like a savory snack."
+    },
+    {
+        "scene_id": "scene_0006",
+        "start_time": "00:04:45",
+        "end_time": "00:06:01",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "surprise",
+                "skepticism",
+                "curiosity"
+            ],
+            "themes": [
+                "baking",
+                "simple recipe",
+                "dessert",
+                "food hack"
+            ],
+            "actions": [
+                "talking",
+                "presenting",
+                "questioning"
+            ],
+            "objects": [
+                "chocolate cookies",
+                "milk",
+                "red velvet cake",
+                "muffin",
+                "table",
+                "scoreboard"
+            ],
+            "characters": [
+                "male hosts"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "studio"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "baking",
+            "dessert",
+            "cupcake",
+            "easy recipe",
+            "Oreo cake",
+            "Korean TV"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "start",
+        "confidence_score": 0.93,
+        "description": "The scene continues the variety show 'Freehan 19'. The hosts introduce a new, very simple baking recipe for a chocolate cup cake. They show that it can be made with just two ingredients from a convenience store: Oreo-like cookies and milk. The hosts express skepticism and surprise at the simplicity."
+    },
+    {
+        "scene_id": "scene_0007",
+        "start_time": "00:06:01",
+        "end_time": "00:06:45",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "amazement",
+                "interest"
+            ],
+            "themes": [
+                "DIY",
+                "baking",
+                "how-to",
+                "simple recipe"
+            ],
+            "actions": [
+                "crushing",
+                "pouring",
+                "mixing",
+                "microwaving"
+            ],
+            "objects": [
+                "chocolate cookies",
+                "milk",
+                "mug",
+                "spoon",
+                "microwave"
+            ],
+            "characters": [
+                "male hosts",
+                "unseen hands"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "studio",
+            "kitchen"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "microwave cake",
+            "mug cake",
+            "3-minute recipe",
+            "dessert",
+            "DIY",
+            "food hack"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "This segment demonstrates the process of making the 3-minute chocolate cup cake. It shows the Oreo-like cookies being crushed inside their wrapper, then poured into a mug. Milk is added and mixed to create a batter. The mixture is then placed in a microwave. The hosts continue to look on with amazement."
+    },
+    {
+        "scene_id": "scene_0008",
+        "start_time": "00:06:45",
+        "end_time": "00:07:34",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "satisfaction",
+                "creativity",
+                "nostalgia"
+            ],
+            "themes": [
+                "food customization",
+                "dessert",
+                "baking hack",
+                "military life"
+            ],
+            "actions": [
+                "presenting",
+                "explaining",
+                "eating",
+                "reminiscing"
+            ],
+            "objects": [
+                "cupcake",
+                "mug",
+                "spoon",
+                "ice cream",
+                "fruit",
+                "marshmallows",
+                "hardtack"
+            ],
+            "characters": [
+                "male hosts"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "studio"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "mug cake",
+            "customizable recipe",
+            "toppings",
+            "dessert",
+            "military food",
+            "baking"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.94,
+        "description": "The finished chocolate mug cake is shown, and it looks surprisingly like a real cupcake. The host explains different variations, such as using hot chocolate mix instead of milk for a richer flavor, or soy milk for a lighter taste. Toppings like ice cream, fruit, and marshmallows are suggested. The scene ends by referencing a similar military recipe using hardtack."
+    },
+    {
+        "scene_id": "scene_0009",
+        "start_time": "00:07:34",
+        "end_time": "00:08:04",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tiredness",
+                "fatigue",
+                "anticipation"
+            ],
+            "themes": [
+                "work life",
+                "energy boost",
+                "sugar rush"
+            ],
+            "actions": [
+                "acting tired",
+                "riding subway",
+                "presenting"
+            ],
+            "objects": [
+                "office supplies",
+                "subway car",
+                "microwave"
+            ],
+            "characters": [
+                "office worker",
+                "subway passengers",
+                "male host"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "subway",
+            "studio"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "energy drink",
+            "sugar rush",
+            "office life",
+            "commuting",
+            "tired",
+            "Korean TV"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.9,
+        "description": "The show transitions to the next segment, introducing a \"3-second sugar rush booster.\" It starts with a short dramatic clip of a tired office worker and people on a subway, setting a scene of exhaustion after a long day. A host then appears and introduces the next topic."
+    },
+    {
+        "scene_id": "scene_0010",
+        "start_time": "00:08:04",
+        "end_time": "00:09:09",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "tiredness",
+                "stress",
+                "craving"
+            ],
+            "themes": [
+                "daily life",
+                "stress relief",
+                "food recipe",
+                "convenience"
+            ],
+            "actions": [
+                "commuting",
+                "shopping",
+                "preparing food",
+                "pouring milk"
+            ],
+            "objects": [
+                "subway",
+                "smartphone",
+                "chocolate chip cookies",
+                "milk carton"
+            ],
+            "characters": [
+                "woman",
+                "man"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "office",
+            "subway",
+            "home",
+            "convenience store"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "after work snack",
+            "convenience store recipe",
+            "easy dessert",
+            "chocolate chip cookies",
+            "stress food"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.95,
+        "description": "A montage shows a woman looking exhausted after a long day at work and on a crowded subway. To relieve her stress, she stops by a convenience store to buy chocolate chip cookies and milk. Back at home, she prepares a simple, no-bake dessert by pouring milk directly into the cookie tray."
+    },
+    {
+        "scene_id": "scene_0011",
+        "start_time": "00:09:09",
+        "end_time": "00:10:03",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "humor",
+                "amusement",
+                "laughter"
+            ],
+            "themes": [
+                "comedy",
+                "reaction",
+                "food review"
+            ],
+            "actions": [
+                "laughing",
+                "talking",
+                "reacting",
+                "discussing",
+                "eating"
+            ],
+            "objects": [
+                "studio desk",
+                "mugs",
+                "score displays",
+                "chocolate chip cookies",
+                "milk",
+                "condensed milk"
+            ],
+            "characters": [
+                "three male hosts"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "television studio"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "studio reaction",
+            "comedy",
+            "food talk show",
+            "easy recipe",
+            "sweet snack",
+            "condensed milk"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "middle",
+        "confidence_score": 0.96,
+        "description": "In a studio setting, three male hosts react with laughter and amusement to the simple cookie and milk recipe. They discuss how incredibly easy it is, joking that it's barely a recipe. The scene then introduces an optional variation for those who love sweetness: adding condensed milk, and shows the different textures the snack can have depending on how long it soaks."
+    },
+    {
+        "scene_id": "scene_0012",
+        "start_time": "00:10:03",
+        "end_time": "00:11:12",
+        "odk_id": "None",
+        "labels": {
+            "emotions": [
+                "stress",
+                "craving",
+                "satisfaction",
+                "amusement"
+            ],
+            "themes": [
+                "stress relief",
+                "food recipe",
+                "extreme sweets",
+                "convenience"
+            ],
+            "actions": [
+                "preparing food",
+                "pouring chocolate milk",
+                "slicing banana",
+                "eating",
+                "reacting"
+            ],
+            "objects": [
+                "chocolate chip cookies",
+                "chocolate milk",
+                "banana",
+                "plastic spoon"
+            ],
+            "characters": [
+                "three male hosts",
+                "woman"
+            ],
+            "weather": [],
+            "brands": []
+        },
+        "locations": [
+            "television studio",
+            "office",
+            "kitchen"
+        ],
+        "genre": "variety show",
+        "iab_categories": [],
+        "language": "ko-KR",
+        "keywords": [
+            "easy recipe",
+            "no-bake dessert",
+            "chocolate milk",
+            "banana",
+            "stress food",
+            "ultimate dessert"
+        ],
+        "ad_marker_type": "SCTE-35",
+        "ad_marker_position": "end",
+        "confidence_score": 0.97,
+        "description": "The hosts discuss the convenience of the no-dishes recipe. The scene then presents an upgraded version for extreme stress: using chocolate milk instead of regular milk and adding sliced bananas on top of the cookies. The hosts and visuals emphasize this combination as the ultimate sweet, stress-relieving treat, creating a powerful synergy of flavors. The final shot is a close-up of the completed dessert."
+    }
+]
